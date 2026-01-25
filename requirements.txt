@@ -1,0 +1,20 @@
+# Python Dependencies for Manufacturing Demand Forecasting System
+
+# Core Data Science
+pandas==2.3.3
+numpy==2.4.1
+
+# Machine Learning
+scikit-learn==1.8.0
+xgboost==3.1.3
+
+# Visualization
+plotly==6.5.2
+matplotlib==3.10.0
+
+# Dashboard
+streamlit==1.53.1
+
+# Utilities
+python-dateutil==2.9.0.post0
+pytz==2025.2
