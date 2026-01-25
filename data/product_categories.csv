@@ -1,0 +1,11 @@
+category_id,category_name,category_type,business_unit,category_manager
+CAT-001,Power Tools,A,Industrial,Allison Hill
+CAT-002,Hand Tools,B,Industrial,Noah Rhodes
+CAT-003,Fasteners,C,Components,Angie Henderson
+CAT-004,Safety Equipment,A,Safety,Daniel Wagner
+CAT-005,Electrical Components,B,Electrical,Cristian Santos
+CAT-006,Hydraulic Systems,A,Hydraulics,Connie Lawrence
+CAT-007,Pneumatic Tools,B,Industrial,Abigail Shaffer
+CAT-008,Cutting Tools,B,Machining,Gina Moore
+CAT-009,Measuring Instruments,C,Precision,Gabrielle Davis
+CAT-010,Lubricants & Fluids,C,Consumables,Ryan Munoz

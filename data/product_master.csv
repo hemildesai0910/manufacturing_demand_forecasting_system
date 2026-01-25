@@ -1,0 +1,501 @@
+sku_id,product_name,category_id,subcategory,unit_cost,list_price,lifecycle_stage,introduction_date,lead_time_days,weight_kg,supplier_id,min_order_qty,product_family,is_active,abc_classification
+SKU-00001,Compact Drill Basic,CAT-001,Rotary Hammers,218.54,533.43,MATURE,2018-02-22,68,22.35,SUP-023,10,Power Tools Family 3,True,A
+SKU-00002,Standard Sander Elite,CAT-001,Cordless Drills,439.78,888.94,MATURE,2017-05-10,31,36.13,SUP-030,100,Power Tools Family 2,True,A
+SKU-00003,Industrial Saw Premium,CAT-001,Angle Grinders,131.82,200.38,MATURE,2020-12-11,73,1.25,SUP-027,10,Power Tools Family 3,True,A
+SKU-00004,Compact Drill Pro,CAT-001,Impact Drivers,112.77,186.14,MATURE,2020-06-26,76,30.96,SUP-044,25,Power Tools Family 4,True,A
+SKU-00005,Standard Pliers Premium,CAT-001,Cordless Drills,260.04,606.4,MATURE,2018-09-14,68,0.76,SUP-025,25,Power Tools Family 2,True,A
+SKU-00006,Industrial Sander Basic,CAT-001,Angle Grinders,413.78,689.16,NEW,2024-12-05,57,22.06,SUP-007,25,Power Tools Family 1,True,A
+SKU-00007,Standard Hammer Premium,CAT-004,Rotary Hammers,640.82,339.952,MATURE,2017-02-20,31,21.32,SUP-042,25,Power Tools Family 2,True,A
+SKU-00008,Compact Grinder Basic,CAT-001,Angle Grinders,64.09,148.1,MATURE,2020-06-14,65,29.94,SUP-048,100,Power Tools Family 3,True,A
+SKU-00009,Heavy-Duty Router Elite,CAT-001,Impact Drivers,284.38,697.69,DECLINE,2018-01-30,76,41.45,SUP-026,1,Power Tools Family 4,True,A
+SKU-00010,Heavy-Duty Saw Pro,CAT-001,Angle Grinders,323.17,527.15,GROWTH,2022-09-02,54,49.35,,1,Power Tools Family 4,True,A
+SKU-00011,Compact Impact Driver Advanced,CAT-001,Rotary Hammers,182.07,239.77,GROWTH,2023-07-26,64,39.53,SUP-005,5,Power Tools Family 3,True,A
+SKU-00012,Industrial Router Advanced,CAT-001,Cordless Drills,342.98,822.46,DECLINE,2016-11-14,63,4.86,,100,Power Tools Family 4,True,A
+SKU-00013,Professional Pliers Pro,CAT-001,Angle Grinders,349.67,702.67,GROWTH,2023-12-28,30,19.21,SUP-047,100,Power Tools Family 3,True,A
+SKU-00014,Compact Pliers Max,CAT-001,Rotary Hammers,392.35,774.32,MATURE,2018-08-15,56,26.18,SUP-015,5,Power Tools Family 2,True,A
+SKU-00015,Industrial Sander Basic,CAT-001,Cordless Drills,247.7,381.97,DECLINE,2015-07-18,81,28.21,SUP-004,100,Power Tools Family 1,True,A
+SKU-00016,Compact Sander Advanced,CAT-001,Rotary Hammers,162.18,290.7,MATURE,2018-02-07,42,3.94,SUP-022,25,Power Tools Family 2,True,A
+SKU-00017,Compact Sander Advanced,CAT-001,Cordless Drills,330.96,547.66,GROWTH,2022-07-27,73,9.41,SUP-030,100,Power Tools Family 3,True,A
+SKU-00018,Professional Router Ultra,CAT-001,,195.96,283.45,MATURE,2020-06-26,62,13.68,SUP-027,100,Power Tools Family 1,True,A
+SKU-00019,Standard Impact Driver Max,CAT-001,Impact Drivers,418.11,975.39,NEW,2024-05-16,66,34.65,SUP-042,25,Power Tools Family 4,True,A
+SKU-00020,Heavy-Duty Saw Premium,CAT-001,Impact Drivers,474.31,800.56,MATURE,2017-07-25,81,18.25,SUP-049,5,Power Tools Family 4,True,A
+SKU-00021,Industrial Sander Elite,CAT-001,Angle Grinders,161.09,344.03,MATURE,2018-05-26,46,13.41,SUP-002,5,Power Tools Family 4,True,A
+SKU-00022,Professional Router Basic,CAT-001,Impact Drivers,73.17,119.58,DECLINE,2015-02-06,31,26.59,SUP-026,100,Power Tools Family 4,True,A
+SKU-00023,Heavy-Duty Drill Elite,CAT-001,Cordless Drills,316.71,442.46,MATURE,2019-11-28,67,18.45,SUP-034,100,Power Tools Family 2,True,A
+SKU-00024,Heavy-Duty Wrench Max,CAT-001,Cordless Drills,291.1,409.97,DECLINE,2015-11-12,88,9.41,SUP-029,10,Power Tools Family 4,True,A
+SKU-00025,Standard Screwdriver Basic,CAT-001,Rotary Hammers,196.68,307.67,MATURE,2020-08-08,49,32.29,SUP-041,1,Power Tools Family 4,True,A
+SKU-00026,Standard Hammer Ultra,CAT-001,Angle Grinders,224.03,543.07,GROWTH,2023-10-15,79,46.24,SUP-030,5,Power Tools Family 3,True,A
+SKU-00027,Standard Router Elite,CAT-001,Impact Drivers,152.85,230.79,OBSOLETE,2012-08-21,78,12.17,SUP-048,100,Power Tools Family 4,False,A
+SKU-00028,Industrial Pliers Max,CAT-001,Angle Grinders,301.23,710.66,GROWTH,2023-02-17,64,35.05,SUP-016,10,Power Tools Family 4,True,A
+SKU-00029,Industrial Wrench Max,CAT-001,Impact Drivers,449.19,1004.32,MATURE,2019-05-26,78,8.17,,25,Power Tools Family 2,True,A
+SKU-00030,Standard Pliers Ultra,CAT-001,Cordless Drills,54.14,76.97,MATURE,2018-07-03,75,27.48,SUP-035,50,Power Tools Family 1,True,A
+SKU-00031,Compact Saw Elite,CAT-001,Impact Drivers,129.17,170.72,MATURE,2018-10-09,49,18.39,,10,Power Tools Family 1,True,A
+SKU-00032,Professional Screwdriver Pro,CAT-001,Angle Grinders,188.63,368.02,MATURE,2019-09-20,84,12.6,SUP-030,100,Power Tools Family 2,True,A
+SKU-00033,Professional Screwdriver Ultra,CAT-001,Rotary Hammers,226.89,537.84,MATURE,2020-05-21,50,25.18,SUP-028,1,Power Tools Family 1,True,A
+SKU-00034,Industrial Drill Basic,CAT-001,Cordless Drills,291.66,122.86400000000002,MATURE,2017-09-04,78,2.28,SUP-044,25,Power Tools Family 2,True,A
+SKU-00035,Industrial Router Advanced,CAT-001,Rotary Hammers,479.27,1149.21,MATURE,2018-02-06,53,16.6,SUP-046,50,Power Tools Family 3,True,A
+SKU-00036,Compact Router Ultra,CAT-001,Impact Drivers,483.63,1123.77,GROWTH,2022-12-07,32,8.56,SUP-025,5,Power Tools Family 3,True,A
+SKU-00037,Professional Drill Basic,CAT-006,Rotary Hammers,429.9,1038.64,NEW,2024-04-23,61,33.59,SUP-023,5,Power Tools Family 3,True,A
+SKU-00038,Industrial Grinder Premium,CAT-001,Cordless Drills,283.25,666.44,Mature,2017-02-15,72,35.47,SUP-039,50,Power Tools Family 2,True,A
+SKU-00039,Heavy-Duty Pliers Premium,CAT-001,Impact Drivers,414.21,941.15,DECLINE,2017-07-27,89,25.62,SUP-036,50,Power Tools Family 4,True,A
+SKU-00040,Standard Impact Driver Advanced,CAT-001,Impact Drivers,342.48,733.72,MATURE,2018-05-06,80,16.97,SUP-028,5,Power Tools Family 2,True,A
+SKU-00041,Industrial Pliers Pro,CAT-001,Rotary Hammers,247.31,520.95,MATURE,2019-06-07,51,29.58,,1,Power Tools Family 4,True,A
+SKU-00042,Professional Drill Pro,CAT-001,Rotary Hammers,67.48,112.27,MATURE,2019-04-30,62,41.41,SUP-044,25,Power Tools Family 1,True,A
+SKU-00043,Heavy-Duty Sander Pro,CAT-001,Impact Drivers,255.77,590.94,GROWTH,2023-06-14,76,35.01,SUP-040,25,Power Tools Family 4,True,A
+SKU-00044,Industrial Saw Pro,CAT-001,Angle Grinders,489.13,938.92,MATURE,2019-03-17,85,13.61,SUP-028,5,Power Tools Family 3,True,A
+SKU-00045,Compact Pliers Advanced,CAT-001,Impact Drivers,162.89,247.78,New,2024-05-06,38,34.46,SUP-001,5,Power Tools Family 2,True,A
+SKU-00046,Standard Hammer Premium,CAT-001,Impact Drivers,120.4,192.67,MATURE,2019-06-22,54,33.04,SUP-001,50,Power Tools Family 3,True,A
+SKU-00047,Heavy-Duty Pliers Advanced,CAT-001,Angle Grinders,345.7,630.14,MATURE,2017-12-29,55,17.86,SUP-037,100,Power Tools Family 1,True,A
+SKU-00048,Standard Pliers Advanced,CAT-001,Impact Drivers,203.85,287.46,NEW,2024-04-03,75,48.98,SUP-005,25,Power Tools Family 4,True,A
+SKU-00049,Heavy-Duty Wrench Basic,CAT-001,Rotary Hammers,94.03,177.7,MATURE,2017-05-30,59,32.52,SUP-010,100,Power Tools Family 1,True,A
+SKU-00050,Professional Pliers Ultra,CAT-001,Cordless Drills,449.01,724.28,NEW,2024-05-26,87,25.1,,50,Power Tools Family 4,True,A
+SKU-00051,Standard Sander Pro,CAT-002,Pliers,327.13,795.81,DECLINE,2016-07-21,40,40.07,SUP-012,5,Hand Tools Family 3,True,A
+SKU-00052,Compact Screwdriver Premium,CAT-002,Hammers,339.48,628.0,MATURE,2017-06-20,16,41.04,SUP-040,5,Hand Tools Family 3,True,A
+SKU-00053,Industrial Sander Pro,CAT-002,Wrenches,138.11,191.03,GROWTH,2023-03-09,32,30.95,SUP-023,1,Hand Tools Family 2,True,A
+SKU-00054,Compact Sander Pro,CAT-002,Wrenches,193.54,447.82,NEW,2024-04-24,22,24.85,SUP-045,10,Hand Tools Family 1,True,A
+SKU-00055,Heavy-Duty Saw Premium,CAT-007,Hammers,67.63,121.84,OBSOLETE,2025-11-18,23,21.23,SUP-024,10,Hand Tools Family 1,False,A
+SKU-00056,Heavy-Duty Hammer Elite,CAT-006,Utility Knives,379.24,551.12,GROWTH,2022-10-03,37,43.37,SUP-032,50,Hand Tools Family 4,True,A
+SKU-00057,Standard Screwdriver Premium,CAT-002,Screwdrivers,243.05,534.96,MATURE,2018-08-13,43,45.14,SUP-020,1,Hand Tools Family 2,True,A
+SKU-00058,Standard Hammer Advanced,CAT-002,Screwdrivers,183.94,261.19,NEW,2024-08-20,32,4.66,SUP-007,25,Hand Tools Family 2,True,A
+SKU-00059,Standard Saw Pro,CAT-002,Screwdrivers,354.55,666.2,MATURE,2020-08-11,34,4.68,SUP-012,1,Hand Tools Family 4,True,A
+SKU-00060,Heavy-Duty Wrench Ultra,CAT-002,Screwdrivers,352.63,776.8,MATURE,2019-06-13,20,4.65,SUP-042,5,Hand Tools Family 3,True,A
+SKU-00061,Compact Saw Pro,CAT-002,,498.17,681.02,MATURE,2018-12-31,24,35.32,SUP-047,25,Hand Tools Family 1,True,A
+SKU-00062,Heavy-Duty Saw Elite,CAT-002,Hammers,392.68,801.8,GROWTH,2023-11-30,27,35.08,SUP-042,1,Hand Tools Family 2,True,A
+SKU-00063,Standard Pliers Ultra,CAT-002,Hammers,451.35,666.16,MATURE,2017-01-17,32,29.11,SUP-045,1,Hand Tools Family 2,True,A
+SKU-00064,Professional Grinder Max,CAT-002,Screwdrivers,415.76,1013.08,OBSOLETE,2013-11-04,17,18.88,SUP-031,10,Hand Tools Family 1,False,A
+SKU-00065,Standard Saw Ultra,CAT-002,Utility Knives,220.09,472.34,GROWTH,2023-12-12,20,21.78,SUP-045,50,Hand Tools Family 2,True,A
+SKU-00066,Compact Drill Basic,CAT-002,Utility Knives,260.9,356.79,GROWTH,2023-06-25,20,37.33,SUP-013,25,Hand Tools Family 2,True,A
+SKU-00067,Compact Saw Advanced,CAT-002,Hammers,230.1,431.04,NEW,2024-04-26,19,40.13,SUP-045,50,Hand Tools Family 1,True,A
+SKU-00068,Standard Wrench Ultra,CAT-002,,195.21,263.94,DECLINE,2016-11-30,18,12.72,SUP-019,25,Hand Tools Family 1,True,A
+SKU-00069,Standard Wrench Pro,CAT-002,Hammers,285.39,586.56,MATURE,2017-01-24,14,31.42,,1,Hand Tools Family 3,True,A
+SKU-00070,Professional Drill Ultra,CAT-002,,176.43,430.58,DECLINE,2016-05-06,37,31.04,SUP-008,5,Hand Tools Family 4,True,A
+SKU-00071,Professional Router Ultra,CAT-002,Utility Knives,341.08,602.32,GROWTH,2023-12-21,41,18.08,SUP-036,10,Hand Tools Family 2,True,A
+SKU-00072,Professional Grinder Elite,CAT-002,Pliers,64.54,105.57,MATURE,2019-09-29,41,13.62,SUP-013,100,Hand Tools Family 3,True,A
+SKU-00073,Standard Drill Premium,CAT-002,Utility Knives,420.14,1025.05,MATURE,2019-10-10,23,46.64,SUP-045,50,Hand Tools Family 3,True,A
+SKU-00074,Compact Impact Driver Pro,CAT-002,Wrenches,235.06,524.93,MATURE,2017-07-19,30,18.9,,1,Hand Tools Family 2,True,A
+SKU-00075,Industrial Hammer Premium,CAT-002,Utility Knives,423.12,839.01,NEW,2024-04-14,16,6.78,SUP-021,100,Hand Tools Family 4,True,A
+SKU-00076,Standard Drill Premium,CAT-002,Wrenches,415.81,1039.37,OBSOLETE,2013-01-03,36,38.47,SUP-037,5,Hand Tools Family 2,False,A
+SKU-00077,Standard Saw Premium,CAT-002,Wrenches,220.03,349.7,GROWTH,2022-06-30,32,13.81,,100,Hand Tools Family 1,True,A
+SKU-00078,Standard Wrench Pro,CAT-002,Utility Knives,352.27,719.24,MATURE,2018-01-02,20,33.61,SUP-034,100,Hand Tools Family 2,True,A
+SKU-00079,Standard Screwdriver Premium,CAT-002,Wrenches,424.12,707.99,DECLINE,2018-05-12,18,4.51,SUP-017,50,Hand Tools Family 1,True,A
+SKU-00080,Industrial Saw Ultra,CAT-002,Utility Knives,337.71,765.27,DECLINE,2016-11-30,15,17.59,SUP-034,5,Hand Tools Family 2,True,A
+SKU-00081,Industrial Pliers Max,CAT-002,Pliers,299.67,422.29,MATURE,2020-04-28,19,22.6,SUP-015,25,Hand Tools Family 2,True,A
+SKU-00082,Standard Impact Driver Elite,CAT-002,Pliers,329.94,770.35,DECLINE,2016-07-17,23,46.34,SUP-010,1,Hand Tools Family 4,True,A
+SKU-00083,Professional Grinder Basic,CAT-002,,79.81,108.14,MATURE,2020-06-11,43,31.71,SUP-048,10,Hand Tools Family 3,True,A
+SKU-00084,Professional Impact Driver Advanced,CAT-999,Wrenches,291.77,540.4,MATURE,2017-03-06,29,32.08,SUP-040,25,Hand Tools Family 4,True,A
+SKU-00085,Compact Hammer Premium,CAT-002,Utility Knives,552.64,188.20000000000002,MATURE,2019-03-02,31,30.14,,50,Hand Tools Family 1,True,A
+SKU-00086,Compact Saw Premium,CAT-002,Hammers,205.29,352.51,NEW,2024-11-21,14,26.77,SUP-012,5,Hand Tools Family 2,True,A
+SKU-00087,Industrial Router Elite,CAT-002,Pliers,213.92,407.33,MATURE,2018-01-01,39,39.99,SUP-022,100,Hand Tools Family 3,True,A
+SKU-00088,Compact Sander Max,CAT-002,Pliers,464.39,637.75,GROWTH,2023-03-13,21,37.44,SUP-015,100,Hand Tools Family 2,True,A
+SKU-00089,Standard Hammer Advanced,CAT-002,Utility Knives,328.21,571.98,MATURE,2020-01-03,39,1.93,SUP-007,10,Hand Tools Family 3,True,A
+SKU-00090,Heavy-Duty Screwdriver Advanced,CAT-002,Utility Knives,430.0,945.8,NEW,2024-09-30,39,17.77,SUP-015,1,Hand Tools Family 3,True,A
+SKU-00091,Compact Pliers Max,CAT-002,Wrenches,219.78,291.0,MATURE,2017-07-27,35,16.44,SUP-044,1,Hand Tools Family 1,True,A
+SKU-00092,Standard Router Pro,CAT-002,Wrenches,204.32,381.82,MATURE,2020-05-14,26,24.03,SUP-036,100,Hand Tools Family 2,True,A
+SKU-00093,Industrial Grinder Max,CAT-002,Pliers,300.98,603.12,MATURE,2019-11-04,18,18.22,SUP-026,5,Hand Tools Family 3,True,A
+SKU-00094,Industrial Sander Basic,CAT-002,Pliers,210.24,522.21,MATURE,2017-05-30,34,5.18,SUP-006,100,Hand Tools Family 3,True,A
+SKU-00095,Standard Router Premium,CAT-002,Screwdrivers,269.51,625.54,NEW,2024-12-15,44,2.88,SUP-009,10,Hand Tools Family 3,True,A
+SKU-00096,Heavy-Duty Drill Pro,CAT-002,Screwdrivers,58.21,124.36,OBSOLETE,2016-12-28,15,28.84,SUP-011,25,Hand Tools Family 3,False,A
+SKU-00097,Heavy-Duty Drill Pro,CAT-002,Pliers,417.68,672.25,GROWTH,2023-09-13,15,27.88,SUP-008,5,Hand Tools Family 3,True,A
+SKU-00098,Standard Router Elite,CAT-002,Screwdrivers,427.36,660.74,OBSOLETE,2014-09-20,32,10.06,SUP-020,1,Hand Tools Family 4,False,A
+SKU-00099,Industrial Wrench Premium,CAT-002,Wrenches,101.68,206.68,GROWTH,2022-11-15,44,24.11,SUP-043,10,Hand Tools Family 1,True,A
+SKU-00100,Compact Saw Basic,CAT-002,Hammers,216.15,398.83,MATURE,2020-07-14,15,16.19,SUP-002,25,Hand Tools Family 1,True,A
+SKU-00101,Composite Bolts Advanced,CAT-003,Screws,38.05,49.59,GROWTH,2023-12-31,13,39.74,SUP-031,1,Fasteners Family 1,True,B
+SKU-00102,Composite Rivets Elite,CAT-005,Washers,127.98,314.58,GROWTH,2023-07-10,17,46.92,,10,Fasteners Family 3,True,B
+SKU-00103,Aluminum Bolts Max,CAT-003,Screws,140.44,304.18,NEW,2024-12-14,14,41.41,SUP-037,100,Fasteners Family 4,True,B
+SKU-00104,Steel Screws Elite,CAT-003,,41.28,61.79,DECLINE,2015-03-02,20,26.2,SUP-004,1,Fasteners Family 1,True,B
+SKU-00105,Steel Screws Advanced,CAT-003,Rivets,96.48,204.5,MATURE,2019-04-27,20,44.99,,1,Fasteners Family 3,True,B
+SKU-00106,Carbon Rivets Basic,CAT-003,Nuts,77.04,153.53,MATURE,2018-04-01,13,26.64,SUP-040,10,Fasteners Family 3,True,B
+SKU-00107,Aluminum Nuts Advanced,CAT-003,Nuts,352.0,85.45,MATURE,2019-06-28,10,39.72,SUP-029,1,Fasteners Family 4,True,B
+SKU-00108,Carbon Bolts Elite,CAT-003,Screws,116.39,231.36,OBSOLETE,2012-12-30,7,35.38,SUP-027,1,Fasteners Family 2,False,B
+SKU-00109,Carbon Nuts Max,CAT-003,Nuts,46.59,100.49,MATURE,2018-08-21,12,41.08,SUP-031,25,Fasteners Family 1,True,B
+SKU-00110,Steel Washers Advanced,CAT-003,Bolts,36.57,64.98,MATURE,2017-06-27,19,11.54,SUP-012,50,Fasteners Family 2,True,B
+SKU-00111,Carbon Nuts Elite,CAT-003,Washers,21.59,43.56,MATURE,2018-10-31,17,29.99,SUP-020,10,Fasteners Family 2,True,B
+SKU-00112,Titanium Screws Advanced,CAT-003,Nuts,138.1,276.21,MATURE,2018-10-10,16,47.37,SUP-012,5,Fasteners Family 1,True,B
+SKU-00113,Aluminum Bolts Basic,CAT-003,Nuts,38.09,54.12,GROWTH,2023-10-02,18,28.3,SUP-004,50,Fasteners Family 4,True,B
+SKU-00114,Carbon Screws Max,CAT-003,Bolts,22.99,47.86,MATURE,2017-03-02,15,21.26,SUP-029,100,Fasteners Family 4,True,B
+SKU-00115,Titanium Screws Basic,CAT-003,Rivets,129.26,309.29,GROWTH,2023-08-08,16,41.96,SUP-023,1,Fasteners Family 1,True,B
+SKU-00116,Carbon Rivets Max,CAT-003,Bolts,133.09,255.87,MATURE,2019-03-13,15,37.24,SUP-010,25,Fasteners Family 1,True,B
+SKU-00117,Steel Screws Elite,CAT-008,Rivets,20.6,35.03,MATURE,2019-07-15,16,46.0,SUP-002,5,Fasteners Family 3,True,B
+SKU-00118,Titanium Bolts Pro,CAT-003,Rivets,115.88,213.52,GROWTH,2022-12-25,12,8.9,SUP-007,25,Fasteners Family 2,True,B
+SKU-00119,Carbon Screws Basic,CAT-003,Screws,2.44,40.85,MATURE,2018-04-05,12,11.08,SUP-021,1,Fasteners Family 3,True,B
+SKU-00120,Carbon Rivets Premium,CAT-003,Bolts,146.82,271.73,MATURE,2020-01-26,18,26.8,SUP-040,1,Fasteners Family 3,True,B
+SKU-00121,Carbon Rivets Elite,CAT-003,Screws,97.4,134.46,MATURE,2018-05-26,9,17.53,SUP-030,50,Fasteners Family 1,True,B
+SKU-00122,Steel Washers Pro,CAT-003,Rivets,24.75,46.2,MATURE,2020-12-15,7,38.8,SUP-047,5,Fasteners Family 2,True,B
+SKU-00123,Composite Nuts Max,CAT-003,Washers,89.48,167.98,MATURE,2018-05-31,10,9.18,SUP-029,10,Fasteners Family 4,True,B
+SKU-00124,Steel Screws Premium,CAT-003,Screws,5.54,131.68,MATURE,2020-10-07,13,7.89,SUP-007,50,Fasteners Family 4,True,B
+SKU-00125,Steel Screws Premium,CAT-003,Screws,23.52,36.84,GROWTH,2023-09-15,19,29.79,,50,Fasteners Family 3,True,B
+SKU-00126,Carbon Screws Ultra,CAT-003,Screws,135.37,266.42,MATURE,2020-09-28,14,36.14,SUP-046,10,Fasteners Family 4,True,B
+SKU-00127,Composite Nuts Elite,CAT-003,Washers,71.63,150.55,GROWTH,2022-07-06,16,4.37,SUP-023,50,Fasteners Family 3,True,B
+SKU-00128,Carbon Nuts Premium,CAT-003,,35.96,84.57,MATURE,2020-10-12,8,45.54,SUP-005,25,Fasteners Family 3,True,B
+SKU-00129,Titanium Washers Premium,CAT-003,Bolts,53.73,94.32,MATURE,2019-12-03,10,31.25,SUP-038,100,Fasteners Family 1,True,B
+SKU-00130,Titanium Screws Elite,CAT-003,Washers,76.7,126.81,DECLINE,2016-09-01,18,7.09,SUP-010,100,Fasteners Family 4,True,B
+SKU-00131,Composite Rivets Basic,CAT-003,Screws,0.0,0.0,GROWTH,2022-10-22,7,13.51,SUP-040,5,Fasteners Family 1,True,B
+SKU-00132,Carbon Washers Ultra,CAT-003,Nuts,72.33,112.95,MATURE,2019-08-27,10,6.7,SUP-029,50,Fasteners Family 2,True,B
+SKU-00133,Composite Washers Advanced,CAT-003,Nuts,55.4,73.24,DECLINE,2018-11-22,10,24.95,SUP-034,1,Fasteners Family 1,True,B
+SKU-00134,Steel Screws Premium,CAT-003,Rivets,104.68,240.32,GROWTH,2023-06-06,11,13.26,SUP-031,100,Fasteners Family 3,True,B
+SKU-00135,Titanium Bolts Advanced,CAT-003,Nuts,97.66,197.34,MATURE,2019-10-05,16,45.73,SUP-026,50,Fasteners Family 4,True,B
+SKU-00136,Titanium Nuts Advanced,CAT-999,Nuts,120.22,217.17,MATURE,2017-03-17,7,4.23,SUP-036,10,Fasteners Family 2,True,B
+SKU-00137,Aluminum Bolts Pro,CAT-003,Nuts,28.87,66.54,MATURE,2019-02-26,7,36.1,SUP-040,10,Fasteners Family 2,True,B
+SKU-00138,Carbon Rivets Advanced,CAT-003,Bolts,81.89,171.67,DECLINE,2018-10-26,14,10.83,SUP-036,25,Fasteners Family 3,True,B
+SKU-00139,Carbon Washers Basic,CAT-003,Rivets,97.36,132.58,MATURE,2020-01-03,17,16.78,SUP-026,5,Fasteners Family 1,True,B
+SKU-00140,Aluminum Washers Ultra,CAT-003,Washers,64.77,111.52,MATURE,2020-11-02,17,29.95,SUP-025,10,Fasteners Family 3,True,B
+SKU-00141,Aluminum Nuts Basic,CAT-003,Bolts,30.11,39.23,OBSOLETE,2016-09-23,8,5.24,SUP-037,25,Fasteners Family 3,False,B
+SKU-00142,Steel Washers Elite,CAT-003,Nuts,139.25,203.89,OBSOLETE,2012-11-04,18,27.14,SUP-024,10,Fasteners Family 4,False,B
+SKU-00143,Composite Washers Pro,CAT-003,Rivets,103.06,227.86,MATURE,2018-05-02,12,49.03,SUP-018,1,Fasteners Family 4,True,B
+SKU-00144,Aluminum Bolts Ultra,CAT-003,Nuts,48.76,121.17,DECLINE,2018-11-17,16,29.45,SUP-017,5,Fasteners Family 1,True,B
+SKU-00145,Carbon Rivets Premium,CAT-003,Rivets,81.52,136.58,GROWTH,2023-11-30,15,9.71,SUP-008,5,Fasteners Family 3,True,B
+SKU-00146,Titanium Washers Premium,CAT-003,Rivets,142.75,266.82,DECLINE,2016-06-12,9,16.02,SUP-042,1,Fasteners Family 2,True,B
+SKU-00147,Carbon Rivets Ultra,CAT-003,Nuts,97.52,153.68,GROWTH,2022-10-05,9,34.84,SUP-040,5,Fasteners Family 3,True,B
+SKU-00148,Carbon Washers Max,CAT-003,Nuts,72.58,144.22,DECLINE,2015-04-01,12,16.01,SUP-018,1,Fasteners Family 4,True,B
+SKU-00149,Titanium Rivets Ultra,CAT-003,Nuts,75.49,177.54,MATURE,2018-12-25,16,49.52,SUP-013,50,Fasteners Family 2,True,B
+SKU-00150,Titanium Washers Pro,CAT-003,Screws,142.08,320.89,OBSOLETE,2016-12-05,20,4.52,SUP-044,1,Fasteners Family 4,False,B
+SKU-00151,Aluminum Gloves Max,CAT-004,Gloves,133.58,331.39,MATURE,2018-06-26,44,21.13,SUP-005,1,Safety Equipment Family 2,True,B
+SKU-00152,Composite Hard Hats Elite,CAT-004,Safety Glasses,20.44,38.02,GROWTH,2023-05-19,31,11.76,SUP-025,1,Safety Equipment Family 1,True,B
+SKU-00153,Aluminum Ear Protection Basic,CAT-004,Safety Glasses,148.4,269.1,MATURE,2017-04-05,17,10.99,SUP-037,50,Safety Equipment Family 1,True,B
+SKU-00154,Aluminum Hard Hats Ultra,CAT-004,Ear Protection,31.62,56.96,DECLINE,2015-05-18,37,23.42,SUP-013,5,Safety Equipment Family 1,True,B
+SKU-00155,Titanium Respirators Ultra,CAT-004,Ear Protection,116.64,160.72,MATURE,2017-05-09,34,41.55,SUP-046,5,Safety Equipment Family 3,True,B
+SKU-00156,Steel Safety Glasses Advanced,CAT-004,Ear Protection,42.95,67.2,GROWTH,2023-03-15,37,17.57,,100,Safety Equipment Family 3,True,B
+SKU-00157,Carbon Respirators Basic,CAT-004,Hard Hats,48.12,92.49,MATURE,2019-11-10,31,24.61,SUP-017,10,Safety Equipment Family 4,True,B
+SKU-00158,Composite Ear Protection Ultra,CAT-004,Hard Hats,80.24,164.29,MATURE,2017-12-16,22,44.76,SUP-037,5,Safety Equipment Family 3,True,B
+SKU-00159,Titanium Gloves Advanced,CAT-004,Ear Protection,134.07,217.02,GROWTH,2023-01-10,38,42.62,SUP-042,1,Safety Equipment Family 3,True,B
+SKU-00160,Carbon Respirators Basic,CAT-004,Respirators,105.18,206.26,NEW,2024-05-03,28,0.35,SUP-005,5,Safety Equipment Family 2,True,B
+SKU-00161,Composite Safety Glasses Ultra,CAT-004,Safety Glasses,30.54,47.77,MATURE,2018-05-05,30,3.17,SUP-045,100,Safety Equipment Family 1,True,B
+SKU-00162,Titanium Ear Protection Ultra,CAT-004,Hard Hats,137.85,273.71,MATURE,2020-11-23,40,43.24,SUP-033,100,Safety Equipment Family 4,True,B
+SKU-00163,Carbon Gloves Basic,CAT-004,Ear Protection,123.67,258.48,DECLINE,2016-10-09,22,16.77,SUP-045,1,Safety Equipment Family 1,True,B
+SKU-00164,Aluminum Ear Protection Elite,CAT-004,Respirators,108.42,221.43,MATURE,2020-12-26,18,44.06,SUP-031,5,Safety Equipment Family 2,True,B
+SKU-00165,Composite Hard Hats Ultra,CAT-004,Respirators,126.59,199.3,DECLINE,2018-10-13,17,27.85,SUP-013,50,Safety Equipment Family 4,True,B
+SKU-00166,Composite Hard Hats Pro,CAT-004,Ear Protection,20.83,34.25,MATURE,2017-11-22,22,31.63,SUP-031,5,Safety Equipment Family 4,True,B
+SKU-00167,Aluminum Ear Protection Elite,CAT-004,,21.18,48.34,GROWTH,2023-10-09,43,1.02,SUP-041,5,Safety Equipment Family 3,True,B
+SKU-00168,Titanium Ear Protection Max,CAT-004,Safety Glasses,70.98,107.56,Mature,2020-03-30,17,8.77,SUP-036,5,Safety Equipment Family 4,True,B
+SKU-00169,Carbon Gloves Max,CAT-999,Ear Protection,59.13,127.11,NEW,2024-07-11,35,31.08,SUP-018,5,Safety Equipment Family 2,True,B
+SKU-00170,Titanium Ear Protection Max,CAT-004,Hard Hats,146.55,360.91,MATURE,2017-07-31,33,37.94,SUP-007,50,Safety Equipment Family 3,True,B
+SKU-00171,Carbon Hard Hats Basic,CAT-004,Respirators,126.8,221.41,DECLINE,2017-10-01,39,0.15,SUP-034,100,Safety Equipment Family 2,True,B
+SKU-00172,Steel Gloves Elite,CAT-004,Hard Hats,1496.3,271.04,MATURE,2020-11-24,28,39.76,SUP-029,10,Safety Equipment Family 4,True,B
+SKU-00173,Steel Hard Hats Elite,CAT-004,Safety Glasses,129.19,287.76,GROWTH,2023-10-01,40,43.42,SUP-044,25,Safety Equipment Family 1,True,B
+SKU-00174,Steel Respirators Elite,CAT-006,Safety Glasses,142.67,257.33,MATURE,2017-02-21,40,20.53,SUP-038,5,Safety Equipment Family 1,True,B
+SKU-00175,Aluminum Ear Protection Basic,CAT-004,Hard Hats,46.05,107.83,Mature,2017-06-17,25,23.71,SUP-008,25,Safety Equipment Family 2,True,B
+SKU-00176,Composite Safety Glasses Ultra,CAT-004,Gloves,46.48,65.51,GROWTH,2022-07-26,27,26.56,SUP-007,10,Safety Equipment Family 1,True,B
+SKU-00177,Titanium Safety Glasses Premium,CAT-004,Respirators,37.06,49.63,DECLINE,2016-07-18,33,39.85,SUP-025,100,Safety Equipment Family 2,True,B
+SKU-00178,Steel Safety Glasses Max,CAT-004,Hard Hats,97.78,198.38,GROWTH,2023-12-02,19,11.35,SUP-022,100,Safety Equipment Family 1,True,B
+SKU-00179,Composite Hard Hats Max,CAT-004,Respirators,54.97,124.07,MATURE,2019-01-12,21,23.28,SUP-030,5,Safety Equipment Family 2,True,B
+SKU-00180,Carbon Ear Protection Basic,CAT-004,Safety Glasses,146.71,317.81,MATURE,2019-01-04,14,47.64,SUP-041,10,Safety Equipment Family 2,True,B
+SKU-00181,Steel Respirators Basic,CAT-004,Safety Glasses,117.39,173.16,GROWTH,2022-08-14,28,24.99,SUP-022,25,Safety Equipment Family 4,True,B
+SKU-00182,Steel Gloves Advanced,CAT-00,Respirators,64.98,144.97,DECLINE,2019-01-01,14,4.48,SUP-013,100,Safety Equipment Family 1,True,B
+SKU-00183,Steel Respirators Advanced,CAT-004,Hard Hats,127.19,219.95,MATURE,2017-09-30,20,10.12,SUP-015,5,Safety Equipment Family 2,True,B
+SKU-00184,Titanium Respirators Ultra,CAT-004,,41.77,59.55,MATURE,2019-04-08,19,29.78,SUP-009,1,Safety Equipment Family 2,True,B
+SKU-00185,Steel Respirators Basic,CAT-004,Gloves,141.58,345.0,MATURE,2017-12-21,43,30.65,SUP-007,10,Safety Equipment Family 4,True,B
+SKU-00186,Steel Ear Protection Advanced,CAT-004,Ear Protection,91.89,185.34,MATURE,2018-07-22,16,2.13,SUP-042,100,Safety Equipment Family 3,True,B
+SKU-00187,Steel Ear Protection Max,CAT-004,Ear Protection,114.23,229.82,MATURE,2017-05-18,32,11.04,SUP-046,25,Safety Equipment Family 1,True,B
+SKU-00188,Aluminum Ear Protection Elite,CAT-004,Respirators,43.68,98.17,MATURE,2020-03-01,25,27.81,SUP-018,10,Safety Equipment Family 2,True,B
+SKU-00189,Titanium Respirators Advanced,CAT-004,Respirators,63.2,123.3,MATURE,2018-06-23,23,20.22,SUP-029,100,Safety Equipment Family 3,True,B
+SKU-00190,Carbon Ear Protection Ultra,CAT-004,Respirators,46.47,107.27,GROWTH,2022-12-05,39,37.16,SUP-020,50,Safety Equipment Family 4,True,B
+SKU-00191,Titanium Gloves Advanced,CAT-004,Safety Glasses,115.6,256.77,MATURE,2018-05-31,22,21.99,SUP-034,25,Safety Equipment Family 2,True,B
+SKU-00192,Steel Gloves Ultra,CAT-004,Safety Glasses,97.7,219.99,MATURE,2018-12-09,32,14.26,SUP-012,10,Safety Equipment Family 1,True,B
+SKU-00193,Carbon Respirators Premium,CAT-004,Ear Protection,80.56,185.54,GROWTH,2025-06-10,17,45.46,SUP-023,5,Safety Equipment Family 4,True,B
+SKU-00194,Titanium Hard Hats Ultra,CAT-004,Gloves,68.47,131.13,MATURE,2018-04-03,22,12.44,SUP-047,100,Safety Equipment Family 4,True,B
+SKU-00195,Aluminum Ear Protection Elite,CAT-004,Gloves,95.32,199.72,NEW,2024-05-24,40,15.68,,5,Safety Equipment Family 3,True,B
+SKU-00196,Titanium Gloves Max,CAT-004,Respirators,105.38,178.11,MATURE,2020-03-07,36,22.74,SUP-011,5,Safety Equipment Family 3,True,B
+SKU-00197,Titanium Respirators Pro,CAT-004,Respirators,77.46,131.46,MATURE,2018-09-11,43,7.37,SUP-005,25,Safety Equipment Family 4,True,B
+SKU-00198,Aluminum Hard Hats Elite,CAT-004,Ear Protection,100.23,215.3,GROWTH,2023-04-09,38,30.32,SUP-047,50,Safety Equipment Family 4,True,B
+SKU-00199,Carbon Respirators Advanced,CAT-004,Safety Glasses,81.7,188.98,DECLINE,2018-07-31,28,43.43,SUP-044,10,Safety Equipment Family 1,True,B
+SKU-00200,Carbon Ear Protection Ultra,CAT-004,Hard Hats,24.44,60.72,GROWTH,2023-04-18,33,2.68,SUP-001,10,Safety Equipment Family 2,True,B
+SKU-00201,Steel Relays Elite,CAT-005,Circuit Breakers,43.4,61.03,GROWTH,2023-01-21,25,7.5,SUP-024,10,Electrical Components Family 3,True,B
+SKU-00202,Aluminum Relays Basic,CAT-005,Fuses,22.26,37.57,OBSOLETE,2014-02-05,44,12.79,SUP-043,5,Electrical Components Family 3,False,B
+SKU-00203,Titanium Circuit Breakers Premium,CAT-005,Fuses,106.69,156.58,NEW,2024-10-27,33,35.26,SUP-042,25,Electrical Components Family 3,True,B
+SKU-00204,Titanium Circuit Breakers Basic,CAT-005,Fuses,41.11,62.73,MATURE,2019-03-05,19,43.42,SUP-022,5,Electrical Components Family 1,True,B
+SKU-00205,Titanium Relays Basic,CAT-005,Circuit Breakers,128.95,313.82,MATURE,2020-09-10,31,30.93,SUP-008,1,Electrical Components Family 4,True,B
+SKU-00206,Titanium Relays Max,CAT-005,Connectors,34.7,78.24,DECLINE,2016-03-14,32,47.05,SUP-014,50,Electrical Components Family 4,True,B
+SKU-00207,Steel Connectors Max,CAT-005,Switches,104.66,149.45,MATURE,2018-03-29,19,15.97,SUP-033,1,Electrical Components Family 1,True,B
+SKU-00208,Composite Connectors Elite,CAT-999,Connectors,133.2,298.21,MATURE,2019-09-01,24,43.94,SUP-038,100,Electrical Components Family 4,True,B
+SKU-00209,Carbon Relays Basic,CAT-005,,106.79,242.34,MATURE,2018-04-07,36,21.84,SUP-011,1,Electrical Components Family 4,True,B
+SKU-00210,Composite Fuses Max,CAT-005,Switches,58.59,121.81,MATURE,2018-01-09,25,30.53,SUP-015,50,Electrical Components Family 3,True,B
+SKU-00211,Aluminum Relays Elite,CAT-009,Relays,70.51,129.63,GROWTH,2023-11-08,16,11.44,SUP-026,10,Electrical Components Family 3,True,B
+SKU-00212,Aluminum Relays Pro,CAT-005,Fuses,41.9,86.77,MATURE,2018-03-12,34,43.18,,5,Electrical Components Family 2,True,B
+SKU-00213,Aluminum Relays Pro,CAT-005,Switches,138.85,316.1,GROWTH,2022-11-09,15,26.38,SUP-015,25,Electrical Components Family 4,True,B
+SKU-00214,Composite Relays Basic,CAT-005,Connectors,99.03,219.63,DECLINE,2017-08-23,25,47.78,SUP-045,50,Electrical Components Family 3,True,B
+SKU-00215,Carbon Switches Advanced,CAT-005,Switches,76.01,180.61,NEW,2024-10-07,17,46.36,SUP-015,25,Electrical Components Family 1,True,B
+SKU-00216,Composite Relays Ultra,CAT-005,Circuit Breakers,82.29,126.2,GROWTH,2023-07-07,33,33.54,SUP-029,25,Electrical Components Family 3,True,B
+SKU-00217,Carbon Relays Elite,CAT-005,Switches,95.52,134.45,MATURE,2020-12-31,30,48.84,SUP-026,1,Electrical Components Family 2,True,B
+SKU-00218,Titanium Circuit Breakers Pro,CAT-005,Switches,435.5,92.21,GROWTH,2022-12-05,20,14.83,SUP-049,5,Electrical Components Family 1,True,B
+SKU-00219,Carbon Circuit Breakers Pro,CAT-005,Fuses,53.35,131.01,MATURE,2017-02-23,25,2.27,SUP-042,10,Electrical Components Family 1,True,B
+SKU-00220,Steel Connectors Elite,CAT-005,Fuses,98.21,224.21,DECLINE,2016-02-18,22,32.37,SUP-024,5,Electrical Components Family 1,True,B
+SKU-00221,Titanium Switches Elite,CAT-005,Switches,129.18,307.46,MATURE,2017-10-12,40,39.05,SUP-024,10,Electrical Components Family 4,True,B
+SKU-00222,Composite Circuit Breakers Premium,CAT-005,Fuses,75.09,157.76,NEW,2024-06-12,23,22.64,SUP-005,1,Electrical Components Family 3,True,B
+SKU-00223,Composite Connectors Advanced,CAT-005,Fuses,133.0,248.38,Mature,2019-03-12,29,15.68,SUP-035,25,Electrical Components Family 3,True,B
+SKU-00224,Carbon Circuit Breakers Ultra,CAT-005,Relays,91.07,143.74,MATURE,2019-08-12,38,24.89,SUP-002,10,Electrical Components Family 3,True,B
+SKU-00225,Composite Circuit Breakers Max,CAT-005,Fuses,110.37,197.03,MATURE,2017-09-29,22,34.65,SUP-039,25,Electrical Components Family 2,True,B
+SKU-00226,Composite Switches Premium,CAT-005,Switches,33.53,72.74,MATURE,2017-09-29,26,4.06,SUP-040,50,Electrical Components Family 1,True,B
+SKU-00227,Aluminum Connectors Max,CAT-005,Switches,97.45,173.6,MATURE,2018-01-04,22,30.9,SUP-013,1,Electrical Components Family 4,True,B
+SKU-00228,Aluminum Connectors Elite,CAT-005,Fuses,28.79,65.08,GROWTH,2022-11-25,21,44.02,SUP-003,100,Electrical Components Family 4,True,B
+SKU-00229,Steel Connectors Pro,CAT-005,Circuit Breakers,62.16,105.65,MATURE,2019-01-06,25,33.13,SUP-017,10,Electrical Components Family 2,True,B
+SKU-00230,Carbon Fuses Ultra,CAT-005,Relays,78.03,132.67,MATURE,2019-10-07,26,31.78,SUP-047,1,Electrical Components Family 3,True,B
+SKU-00231,Steel Connectors Max,CAT-005,Relays,89.66,126.96,MATURE,2018-07-05,25,17.44,SUP-012,25,Electrical Components Family 3,True,B
+SKU-00232,Carbon Switches Basic,CAT-005,Connectors,140.53,222.26,MATURE,2017-12-01,35,49.62,SUP-040,25,Electrical Components Family 1,True,B
+SKU-00233,Titanium Fuses Basic,CAT-005,Connectors,129.46,249.24,MATURE,2018-04-30,21,37.79,SUP-033,50,Electrical Components Family 4,True,B
+SKU-00234,Carbon Switches Premium,CAT-005,Connectors,85.89,128.07,NEW,2024-10-18,14,11.45,SUP-045,5,Electrical Components Family 1,True,B
+SKU-00235,Aluminum Relays Advanced,CAT-005,Connectors,31.39,76.11,MATURE,2018-09-20,33,14.06,SUP-026,25,Electrical Components Family 2,True,B
+SKU-00236,Steel Switches Elite,CAT-999,Relays,87.04,209.18,MATURE,2020-01-26,41,42.59,SUP-042,25,Electrical Components Family 3,True,B
+SKU-00237,Composite Fuses Max,CAT-005,Circuit Breakers,71.63,139.52,MATURE,2017-10-08,37,26.67,SUP-014,100,Electrical Components Family 3,True,B
+SKU-00238,Steel Circuit Breakers Basic,CAT-005,Relays,122.7,204.38,NEW,2024-06-11,15,7.77,SUP-035,5,Electrical Components Family 2,True,B
+SKU-00239,Carbon Relays Premium,CAT-005,Fuses,146.83,303.81,DECLINE,2016-11-01,42,43.11,SUP-036,100,Electrical Components Family 1,True,B
+SKU-00240,Carbon Circuit Breakers Pro,CAT-005,Fuses,98.81,219.14,GROWTH,2023-10-25,22,41.28,SUP-013,50,Electrical Components Family 2,True,B
+SKU-00241,Steel Circuit Breakers Basic,CAT-005,Relays,28.86,38.42,GROWTH,2022-12-19,41,38.86,SUP-032,25,Electrical Components Family 1,True,B
+SKU-00242,Composite Relays Pro,CAT-005,Switches,141.74,333.27,GROWTH,2023-09-19,19,0.12,SUP-043,100,Electrical Components Family 2,True,B
+SKU-00243,Aluminum Fuses Premium,CAT-005,Switches,104.53,154.95,NEW,2024-09-22,38,3.0,SUP-011,5,Electrical Components Family 1,True,B
+SKU-00244,Titanium Fuses Pro,CAT-005,Connectors,100.53,166.57,MATURE,2017-12-06,34,6.16,SUP-046,10,Electrical Components Family 3,True,B
+SKU-00245,Carbon Fuses Basic,CAT-005,Circuit Breakers,109.98,151.2,MATURE,2018-11-09,18,30.8,SUP-029,25,Electrical Components Family 4,True,B
+SKU-00246,Titanium Connectors Premium,CAT-005,Circuit Breakers,88.52,160.33,GROWTH,2023-10-25,20,26.32,SUP-022,100,Electrical Components Family 3,True,B
+SKU-00247,Carbon Switches Ultra,CAT-005,Relays,115.37,256.49,NEW,2024-03-02,40,20.99,SUP-038,50,Electrical Components Family 2,True,B
+SKU-00248,Carbon Relays Max,CAT-005,Switches,108.53,165.79,MATURE,2018-03-02,34,41.73,SUP-045,50,Electrical Components Family 1,True,B
+SKU-00249,Aluminum Relays Ultra,CAT-005,Circuit Breakers,124.2,304.47,MATURE,2018-04-13,30,27.44,SUP-021,25,Electrical Components Family 4,True,B
+SKU-00250,Titanium Circuit Breakers Advanced,CAT-005,Fuses,32.75,61.76,GROWTH,2023-02-11,22,30.74,SUP-029,100,Electrical Components Family 2,True,B
+SKU-00251,Steel Hoses Pro,CAT-006,Valves,40.33,95.59,OBSOLETE,2016-12-17,85,15.84,SUP-001,5,Hydraulic Systems Family 4,False,C
+SKU-00252,Titanium Valves Pro,CAT-006,,8.44,13.8,DECLINE,2018-05-16,50,41.27,SUP-034,10,Hydraulic Systems Family 2,True,C
+SKU-00253,Composite Hydraulic Pumps Basic,CAT-006,Fittings,33.65,68.54,NEW,2024-12-09,74,7.59,SUP-032,25,Hydraulic Systems Family 1,True,C
+SKU-00254,Carbon Hoses Pro,CAT-006,Cylinders,24.95,33.86,NEW,2024-03-27,72,32.99,SUP-024,10,Hydraulic Systems Family 4,True,C
+SKU-00255,Composite Valves Premium,CAT-006,Hoses,6.6,12.61,MATURE,2020-01-02,65,17.55,SUP-015,10,Hydraulic Systems Family 3,True,C
+SKU-00256,Carbon Hydraulic Pumps Elite,CAT-006,Valves,40.27,69.5,MATURE,2018-11-21,59,41.54,SUP-008,5,Hydraulic Systems Family 2,True,C
+SKU-00257,Composite Cylinders Max,CAT-006,Hoses,8.72,16.72,DECLINE,2018-01-08,54,48.8,SUP-015,5,Hydraulic Systems Family 3,True,C
+SKU-00258,Carbon Hydraulic Pumps Pro,CAT-006,Fittings,10.46,21.32,MATURE,2020-07-17,54,26.56,SUP-010,50,Hydraulic Systems Family 4,True,C
+SKU-00259,Aluminum Cylinders Max,CAT-006,,18.18,45.01,MATURE,2020-07-26,60,26.09,SUP-032,25,Hydraulic Systems Family 2,True,C
+SKU-00260,Steel Fittings Ultra,CAT-00,Hydraulic Pumps,10.76,18.36,DECLINE,2018-07-04,38,18.67,SUP-014,25,Hydraulic Systems Family 2,True,C
+SKU-00261,Aluminum Hydraulic Pumps Ultra,CAT-006,Hydraulic Pumps,32.58,79.23,Growth,2022-12-18,61,24.85,SUP-049,50,Hydraulic Systems Family 3,True,C
+SKU-00262,Aluminum Hoses Basic,CAT-006,Valves,35.22,59.17,DECLINE,2016-11-14,70,27.25,SUP-021,50,Hydraulic Systems Family 2,True,C
+SKU-00263,Composite Valves Ultra,CAT-006,Hoses,25.72,59.43,MATURE,2019-03-27,52,32.84,SUP-011,100,Hydraulic Systems Family 2,True,C
+SKU-00264,Carbon Cylinders Ultra,CAT-006,Fittings,49.31,119.57,NEW,2024-09-14,58,34.3,SUP-027,5,Hydraulic Systems Family 3,True,C
+SKU-00265,Aluminum Hoses Elite,CAT-009,Fittings,26.98,39.95,MATURE,2020-03-30,72,37.93,SUP-033,10,Hydraulic Systems Family 3,True,C
+SKU-00266,Composite Cylinders Advanced,CAT-006,Hydraulic Pumps,9.77,14.47,NEW,2024-04-17,76,43.87,SUP-037,5,Hydraulic Systems Family 2,True,C
+SKU-00267,Titanium Hoses Max,CAT-006,Fittings,5.42,8.65,MATURE,2019-10-11,33,5.05,SUP-032,5,Hydraulic Systems Family 2,True,C
+SKU-00268,Titanium Hydraulic Pumps Max,CAT-006,Valves,14.18,27.88,MATURE,2020-05-16,56,9.48,SUP-041,50,Hydraulic Systems Family 1,True,C
+SKU-00269,Composite Fittings Basic,CAT-006,Hoses,29.94,39.11,MATURE,2019-06-16,41,37.31,SUP-014,1,Hydraulic Systems Family 2,True,C
+SKU-00270,Aluminum Hoses Premium,CAT-006,Hoses,39.14,82.75,MATURE,2018-03-24,35,43.84,SUP-037,5,Hydraulic Systems Family 4,True,C
+SKU-00271,Titanium Valves Premium,CAT-006,Fittings,22.34,46.29,MATURE,2018-03-25,64,6.98,SUP-038,50,Hydraulic Systems Family 2,True,C
+SKU-00272,Carbon Hoses Max,CAT-006,Cylinders,36.3,47.33,MATURE,2020-06-28,86,19.44,SUP-017,25,Hydraulic Systems Family 1,True,C
+SKU-00273,Aluminum Fittings Ultra,CAT-006,Cylinders,33.9,46.71,MATURE,2018-01-19,81,28.08,SUP-024,5,Hydraulic Systems Family 2,True,C
+SKU-00274,Carbon Hydraulic Pumps Max,CAT-006,Hoses,41.22,66.94,DECLINE,2015-05-01,75,7.54,SUP-024,50,Hydraulic Systems Family 4,True,C
+SKU-00275,Carbon Hoses Basic,CAT-006,Cylinders,40.32,86.66,MATURE,2020-12-14,77,18.74,SUP-030,1,Hydraulic Systems Family 3,True,C
+SKU-00276,Carbon Hydraulic Pumps Elite,CAT-006,Fittings,15.61,27.26,NEW,2024-09-07,76,49.92,SUP-045,1,Hydraulic Systems Family 1,True,C
+SKU-00277,Composite Valves Advanced,CAT-006,Hydraulic Pumps,33.69,63.86,GROWTH,2023-08-02,35,49.56,SUP-011,1,Hydraulic Systems Family 2,True,C
+SKU-00278,Carbon Hydraulic Pumps Premium,CAT-006,Hoses,31.45,47.85,MATURE,2020-11-13,32,1.41,SUP-049,100,Hydraulic Systems Family 2,True,C
+SKU-00279,Steel Cylinders Ultra,CAT-006,Cylinders,31.39,67.09,DECLINE,2017-06-19,82,2.9,SUP-035,100,Hydraulic Systems Family 2,True,C
+SKU-00280,Steel Hoses Advanced,CAT-006,Valves,44.27,102.28,GROWTH,2022-08-17,50,22.96,SUP-005,25,Hydraulic Systems Family 2,True,C
+SKU-00281,Titanium Fittings Basic,CAT-006,Hoses,33.4,45.42,DECLINE,2016-06-16,30,39.03,,100,Hydraulic Systems Family 1,True,C
+SKU-00282,Steel Valves Advanced,CAT-006,Fittings,12.15,24.69,GROWTH,2023-12-24,49,32.88,SUP-036,50,Hydraulic Systems Family 2,True,C
+SKU-00283,Carbon Valves Basic,CAT-006,Hoses,17.72,23.99,NEW,2024-06-11,84,45.32,SUP-010,100,Hydraulic Systems Family 3,True,C
+SKU-00284,Composite Hydraulic Pumps Premium,CAT-006,Hydraulic Pumps,25.24,56.33,NEW,2024-10-27,65,1.78,,5,Hydraulic Systems Family 2,True,C
+SKU-00285,Aluminum Valves Elite,CAT-006,Hydraulic Pumps,30.29,51.95,MATURE,2018-01-04,44,1.19,SUP-011,25,Hydraulic Systems Family 4,True,C
+SKU-00286,Carbon Hydraulic Pumps Advanced,CAT-006,Hydraulic Pumps,30.21,73.23,NEW,2024-05-21,86,24.77,SUP-021,5,Hydraulic Systems Family 1,True,C
+SKU-00287,Carbon Cylinders Basic,CAT-006,Valves,34.44,52.96,MATURE,2019-12-28,54,47.36,SUP-012,1,Hydraulic Systems Family 1,True,C
+SKU-00288,Steel Hydraulic Pumps Max,CAT-006,Hydraulic Pumps,10.13,15.01,GROWTH,2023-11-01,86,42.55,SUP-033,1,Hydraulic Systems Family 4,True,C
+SKU-00289,Titanium Valves Max,CAT-006,Hoses,10.16,23.71,MATURE,2019-11-06,51,27.49,SUP-034,100,Hydraulic Systems Family 2,True,C
+SKU-00290,Aluminum Cylinders Premium,CAT-006,Hoses,25.62,48.21,GROWTH,2023-11-25,51,42.51,SUP-002,5,Hydraulic Systems Family 2,True,C
+SKU-00291,Composite Cylinders Elite,CAT-00,Cylinders,43.79,81.11,MATURE,2019-05-25,53,39.37,SUP-038,25,Hydraulic Systems Family 3,True,C
+SKU-00292,Steel Fittings Advanced,CAT-006,Hoses,25.67,34.97,MATURE,2018-05-18,61,13.01,SUP-020,5,Hydraulic Systems Family 3,True,C
+SKU-00293,Composite Cylinders Ultra,CAT-006,Fittings,39.13,86.28,NEW,2024-08-19,50,33.02,SUP-028,100,Hydraulic Systems Family 3,True,C
+SKU-00294,Aluminum Cylinders Ultra,CAT-006,Valves,47.6,93.88,MATURE,2018-08-05,31,3.35,SUP-003,25,Hydraulic Systems Family 1,True,C
+SKU-00295,Carbon Valves Basic,CAT-006,Hydraulic Pumps,22.58,50.99,MATURE,2019-05-12,88,19.08,SUP-019,50,Hydraulic Systems Family 3,True,C
+SKU-00296,Carbon Valves Basic,CAT-006,Fittings,13.8,21.04,NEW,2024-10-23,65,13.89,SUP-008,1,Hydraulic Systems Family 3,True,C
+SKU-00297,Aluminum Hydraulic Pumps Ultra,CAT-006,Valves,13.81,32.82,MATURE,2018-09-27,49,27.94,SUP-002,10,Hydraulic Systems Family 1,True,C
+SKU-00298,Composite Valves Basic,CAT-006,Hoses,45.78,74.72,OBSOLETE,2014-06-19,57,10.18,SUP-008,50,Hydraulic Systems Family 4,False,C
+SKU-00299,Titanium Hoses Advanced,CAT-006,Valves,34.44,51.06,MATURE,2018-05-12,75,4.26,SUP-032,1,Hydraulic Systems Family 4,True,C
+SKU-00300,Aluminum Hoses Advanced,CAT-006,Hoses,38.29,64.46,OBSOLETE,2013-11-27,84,6.21,SUP-030,50,Hydraulic Systems Family 2,False,C
+SKU-00301,Compact Sander Ultra,CAT-007,Impact Wrenches,12.47,29.4,MATURE,2020-04-30,40,34.37,SUP-003,1,Pneumatic Tools Family 4,True,C
+SKU-00302,Industrial Router Basic,CAT-007,Impact Wrenches,37.37,88.51,NEW,2024-05-12,16,9.45,SUP-029,1,Pneumatic Tools Family 4,True,C
+SKU-00303,Compact Wrench Max,CAT-006,Air Compressors,46.32,66.37,MATURE,2017-03-03,24,45.07,SUP-044,25,Pneumatic Tools Family 1,True,C
+SKU-00304,Industrial Drill Premium,CAT-007,Spray Guns,21.1,39.95,DECLINE,2017-09-14,43,8.77,,25,Pneumatic Tools Family 4,True,C
+SKU-00305,Heavy-Duty Sander Premium,CAT-007,Impact Wrenches,8.92,19.3,MATURE,2019-07-06,22,37.01,SUP-018,5,Pneumatic Tools Family 3,True,C
+SKU-00306,Standard Sander Premium,CAT-007,Impact Wrenches,34.3,70.15,MATURE,2018-09-18,25,23.62,SUP-015,10,Pneumatic Tools Family 3,True,C
+SKU-00307,Standard Saw Basic,CAT-007,Air Compressors,6.4,14.0,Growth,2023-10-25,21,0.29,SUP-047,100,Pneumatic Tools Family 1,True,C
+SKU-00308,Heavy-Duty Hammer Pro,CAT-007,Impact Wrenches,34.49,85.88,NEW,2024-05-07,44,17.08,SUP-025,100,Pneumatic Tools Family 3,True,C
+SKU-00309,Standard Saw Max,CAT-007,Impact Wrenches,14.57,19.52,MATURE,2017-05-17,33,46.92,SUP-012,1,Pneumatic Tools Family 3,True,C
+SKU-00310,Professional Grinder Elite,CAT-007,Pneumatic Drills,56.66,33.064,DECLINE,2015-11-21,14,43.72,SUP-027,10,Pneumatic Tools Family 3,True,C
+SKU-00311,Industrial Impact Driver Premium,CAT-007,Impact Wrenches,22.54,39.57,GROWTH,2023-11-12,21,6.53,SUP-019,100,Pneumatic Tools Family 3,True,C
+SKU-00312,Standard Router Advanced,CAT-007,Spray Guns,9.98,18.04,NEW,2024-12-09,27,45.91,SUP-023,100,Pneumatic Tools Family 4,True,C
+SKU-00313,Heavy-Duty Impact Driver Advanced,CAT-007,Air Compressors,36.85,90.91,DECLINE,2015-06-14,22,41.99,SUP-045,100,Pneumatic Tools Family 3,True,C
+SKU-00314,Professional Saw Elite,CAT-007,Pneumatic Drills,30.16,61.95,MATURE,2018-11-07,28,22.55,SUP-038,50,Pneumatic Tools Family 1,True,C
+SKU-00315,Professional Pliers Max,CAT-007,Air Compressors,8.08,13.05,NEW,2024-06-09,37,14.26,SUP-014,10,Pneumatic Tools Family 1,True,C
+SKU-00316,Professional Drill Max,CAT-007,Air Compressors,18.38,30.5,MATURE,2020-10-26,41,42.63,SUP-041,50,Pneumatic Tools Family 2,True,C
+SKU-00317,Professional Impact Driver Basic,CAT-007,Impact Wrenches,20.32,50.53,MATURE,2018-02-27,42,41.92,,100,Pneumatic Tools Family 4,True,C
+SKU-00318,Industrial Wrench Advanced,CAT-007,Impact Wrenches,31.23,77.89,DECLINE,2017-03-13,18,12.69,SUP-037,10,Pneumatic Tools Family 4,True,C
+SKU-00319,Compact Sander Ultra,CAT-007,Air Compressors,10.17,14.37,DECLINE,2015-04-26,16,41.48,SUP-024,1,Pneumatic Tools Family 4,True,C
+SKU-00320,Industrial Pliers Max,CAT-007,Pneumatic Drills,28.29,51.38,MATURE,2020-07-12,28,6.96,SUP-019,5,Pneumatic Tools Family 4,True,C
+SKU-00321,Compact Hammer Basic,CAT-007,Impact Wrenches,24.95,50.62,MATURE,2019-08-16,42,32.02,SUP-007,25,Pneumatic Tools Family 4,True,C
+SKU-00322,Professional Saw Elite,CAT-007,Air Compressors,15.54,34.87,OBSOLETE,2012-11-09,15,13.65,SUP-027,1,Pneumatic Tools Family 1,False,C
+SKU-00323,Compact Router Ultra,CAT-007,Air Compressors,17.1,30.59,DECLINE,2017-06-09,25,30.24,SUP-027,10,Pneumatic Tools Family 4,True,C
+SKU-00324,Compact Sander Premium,CAT-007,,26.13,48.1,MATURE,2018-08-19,21,23.54,SUP-048,50,Pneumatic Tools Family 4,True,C
+SKU-00325,Professional Hammer Max,CAT-007,Spray Guns,14.31,27.48,NEW,2024-10-28,30,11.03,SUP-043,25,Pneumatic Tools Family 4,True,C
+SKU-00326,Industrial Grinder Ultra,CAT-007,Air Compressors,17.82,33.07,MATURE,2019-01-29,43,19.9,SUP-041,1,Pneumatic Tools Family 4,True,C
+SKU-00327,Professional Screwdriver Ultra,CAT-007,Impact Wrenches,8.92,18.2,GROWTH,2022-12-29,22,1.58,SUP-011,100,Pneumatic Tools Family 3,True,C
+SKU-00328,Compact Impact Driver Elite,CAT-007,Spray Guns,25.28,61.05,GROWTH,2022-12-14,25,36.52,SUP-008,50,Pneumatic Tools Family 1,True,C
+SKU-00329,Professional Sander Advanced,CAT-007,Impact Wrenches,16.62,35.06,GROWTH,2022-10-10,41,41.08,SUP-008,1,Pneumatic Tools Family 3,True,C
+SKU-00330,Compact Impact Driver Premium,CAT-007,Impact Wrenches,5.09,11.01,DECLINE,2016-09-05,31,5.81,SUP-030,1,Pneumatic Tools Family 3,True,C
+SKU-00331,Compact Wrench Max,CAT-007,Pneumatic Drills,34.82,49.12,MATURE,2018-06-11,33,45.03,SUP-012,5,Pneumatic Tools Family 3,True,C
+SKU-00332,Compact Hammer Pro,CAT-00,Pneumatic Drills,20.96,50.95,MATURE,2020-09-19,23,18.16,SUP-011,50,Pneumatic Tools Family 2,True,C
+SKU-00333,Industrial Drill Pro,CAT-007,Impact Wrenches,27.6,40.47,GROWTH,2023-12-21,16,36.23,SUP-027,50,Pneumatic Tools Family 2,True,C
+SKU-00334,Standard Grinder Advanced,CAT-007,Pneumatic Drills,28.85,66.2,OBSOLETE,2016-04-20,30,34.77,SUP-012,10,Pneumatic Tools Family 3,False,C
+SKU-00335,Compact Pliers Elite,CAT-001,Pneumatic Drills,26.87,53.54,NEW,2024-07-31,43,27.98,,1,Pneumatic Tools Family 3,True,C
+SKU-00336,Standard Impact Driver Advanced,CAT-007,Pneumatic Drills,41.75,57.65,MATURE,2017-11-28,31,20.25,SUP-045,1,Pneumatic Tools Family 1,True,C
+SKU-00337,Industrial Drill Max,CAT-007,Pneumatic Drills,43.78,87.92,GROWTH,2023-09-23,16,42.89,SUP-015,1,Pneumatic Tools Family 3,True,C
+SKU-00338,Standard Pliers Max,CAT-007,Pneumatic Drills,9.45,22.37,NEW,2024-11-08,35,35.31,SUP-033,5,Pneumatic Tools Family 4,True,C
+SKU-00339,Compact Drill Elite,CAT-007,Air Compressors,12.45,25.84,NEW,2024-11-16,14,47.34,SUP-019,50,Pneumatic Tools Family 2,True,C
+SKU-00340,Heavy-Duty Sander Premium,CAT-007,,34.06,70.31,MATURE,2020-08-29,24,15.63,SUP-038,50,Pneumatic Tools Family 4,True,C
+SKU-00341,Compact Grinder Max,CAT-007,Air Compressors,21.41,33.43,OBSOLETE,2014-09-23,44,34.44,,5,Pneumatic Tools Family 1,False,C
+SKU-00342,Standard Wrench Premium,CAT-007,Air Compressors,15.28,37.79,MATURE,2019-06-25,17,5.06,SUP-046,100,Pneumatic Tools Family 3,True,C
+SKU-00343,Compact Hammer Ultra,CAT-007,Impact Wrenches,22.46,33.51,NEW,2024-11-10,42,22.98,SUP-030,5,Pneumatic Tools Family 1,True,C
+SKU-00344,Industrial Screwdriver Pro,CAT-007,Spray Guns,42.6,74.31,MATURE,2018-02-08,36,22.26,SUP-018,25,Pneumatic Tools Family 1,True,C
+SKU-00345,Industrial Sander Premium,CAT-007,Air Compressors,49.28,81.12,OBSOLETE,2012-11-01,30,19.34,SUP-048,100,Pneumatic Tools Family 4,False,C
+SKU-00346,Industrial Router Ultra,CAT-00,Air Compressors,49.1,92.0,MATURE,2020-01-03,35,12.42,SUP-023,10,Pneumatic Tools Family 3,True,C
+SKU-00347,Compact Hammer Advanced,CAT-007,Spray Guns,18.6,29.98,GROWTH,2023-11-08,34,17.19,SUP-044,50,Pneumatic Tools Family 4,True,C
+SKU-00348,Professional Saw Ultra,CAT-004,Spray Guns,42.38,82.8,GROWTH,2023-04-05,42,22.26,SUP-047,5,Pneumatic Tools Family 3,True,C
+SKU-00349,Compact Saw Max,CAT-007,Pneumatic Drills,14.33,32.08,MATURE,2020-09-20,35,28.51,SUP-019,50,Pneumatic Tools Family 3,True,C
+SKU-00350,Compact Grinder Max,CAT-007,Impact Wrenches,22.78,30.69,MATURE,2020-07-22,35,11.46,SUP-027,50,Pneumatic Tools Family 2,True,C
+SKU-00351,Carbon Taps Premium,CAT-008,End Mills,37.5,72.75,DECLINE,2017-12-04,20,6.33,SUP-017,25,Cutting Tools Family 1,True,C
+SKU-00352,Carbon Taps Premium,CAT-008,Reamers,44.47,108.19,GROWTH,2022-11-23,39,49.05,SUP-044,25,Cutting Tools Family 4,True,C
+SKU-00353,Steel Drill Bits Advanced,CAT-008,Taps,27.14,45.13,MATURE,2017-01-22,43,38.11,SUP-015,10,Cutting Tools Family 3,True,C
+SKU-00354,Aluminum Reamers Ultra,CAT-008,Saw Blades,46.34,80.39,MATURE,2018-05-04,40,20.44,SUP-047,25,Cutting Tools Family 3,True,C
+SKU-00355,Carbon End Mills Advanced,CAT-00,Reamers,48.02,73.98,GROWTH,2022-10-23,26,22.01,SUP-049,1,Cutting Tools Family 4,True,C
+SKU-00356,Carbon Reamers Basic,CAT-008,Drill Bits,15.82,26.48,GROWTH,2022-07-12,28,31.37,SUP-031,5,Cutting Tools Family 4,True,C
+SKU-00357,Titanium Reamers Max,CAT-008,End Mills,46.82,62.58,DECLINE,2016-07-11,23,31.66,,25,Cutting Tools Family 2,True,C
+SKU-00358,Titanium Saw Blades Basic,CAT-008,Reamers,20.0,43.6,MATURE,2017-05-16,16,49.89,SUP-008,5,Cutting Tools Family 1,True,C
+SKU-00359,Steel Drill Bits Advanced,CAT-008,Drill Bits,9.04,11.78,NEW,2024-10-18,38,31.68,SUP-015,50,Cutting Tools Family 1,True,C
+SKU-00360,Steel Reamers Pro,CAT-008,End Mills,38.9,86.47,MATURE,2017-11-08,14,42.31,SUP-002,1,Cutting Tools Family 2,True,C
+SKU-00361,Aluminum Taps Pro,CAT-008,Taps,8.49,15.2,MATURE,2017-03-22,24,17.51,SUP-003,100,Cutting Tools Family 4,True,C
+SKU-00362,Composite Taps Max,CAT-008,Drill Bits,30.97,66.19,NEW,2024-03-23,40,43.46,,1,Cutting Tools Family 3,True,C
+SKU-00363,Carbon End Mills Advanced,CAT-008,Reamers,42.89,68.23,Mature,2020-02-15,15,35.53,SUP-047,25,Cutting Tools Family 2,True,C
+SKU-00364,Steel End Mills Premium,CAT-008,,17.65,39.95,DECLINE,2016-02-17,35,16.14,SUP-039,1,Cutting Tools Family 1,True,C
+SKU-00365,Titanium Drill Bits Premium,CAT-008,Taps,33.82,83.7,MATURE,2018-01-21,32,32.43,SUP-022,1,Cutting Tools Family 3,True,C
+SKU-00366,Aluminum Saw Blades Basic,CAT-008,Reamers,27.64,50.83,MATURE,2019-03-14,31,12.17,SUP-028,100,Cutting Tools Family 4,True,C
+SKU-00367,Aluminum Drill Bits Max,CAT-008,Taps,18.64,30.72,MATURE,2020-04-17,26,45.85,SUP-008,5,Cutting Tools Family 4,True,C
+SKU-00368,Titanium Drill Bits Advanced,CAT-008,End Mills,27.35,44.89,GROWTH,2023-06-18,44,2.81,SUP-012,1,Cutting Tools Family 3,True,C
+SKU-00369,Composite Saw Blades Advanced,CAT-008,Reamers,9.62,14.69,MATURE,2017-12-09,35,35.38,SUP-023,5,Cutting Tools Family 4,True,C
+SKU-00370,Composite Taps Premium,CAT-008,Taps,5.17,8.26,MATURE,2017-10-09,41,5.18,SUP-001,10,Cutting Tools Family 3,True,C
+SKU-00371,Steel Taps Basic,CAT-008,End Mills,71.19,24.336000000000002,MATURE,2018-07-06,32,21.75,SUP-049,100,Cutting Tools Family 4,True,C
+SKU-00372,Steel Saw Blades Max,CAT-008,End Mills,47.13,99.46,GROWTH,2023-10-13,39,28.27,,1,Cutting Tools Family 4,True,C
+SKU-00373,Titanium End Mills Pro,CAT-008,Saw Blades,35.41,51.95,GROWTH,2023-02-19,26,9.22,SUP-024,25,Cutting Tools Family 3,True,C
+SKU-00374,Aluminum Taps Basic,CAT-008,Reamers,47.78,102.41,GROWTH,2023-12-14,33,39.11,SUP-012,50,Cutting Tools Family 2,True,C
+SKU-00375,Steel Saw Blades Basic,CAT-00,Drill Bits,9.72,18.44,MATURE,2018-03-15,22,23.85,,5,Cutting Tools Family 4,True,C
+SKU-00376,Steel Taps Elite,CAT-008,Reamers,21.59,37.65,NEW,2024-01-13,31,27.65,SUP-036,5,Cutting Tools Family 4,True,C
+SKU-00377,Carbon Reamers Max,CAT-008,Saw Blades,21.7,50.86,MATURE,2017-12-05,26,37.73,SUP-045,5,Cutting Tools Family 1,True,C
+SKU-00378,Titanium End Mills Basic,CAT-008,End Mills,11.15,23.21,MATURE,2018-02-15,19,32.28,,25,Cutting Tools Family 4,True,C
+SKU-00379,Composite Taps Pro,CAT-008,Drill Bits,26.07,52.0,NEW,2024-08-22,16,33.38,SUP-049,100,Cutting Tools Family 2,True,C
+SKU-00380,Aluminum Saw Blades Advanced,CAT-008,Taps,28.21,45.74,DECLINE,2017-06-24,26,19.02,SUP-024,5,Cutting Tools Family 2,True,C
+SKU-00381,Steel Drill Bits Max,CAT-008,Reamers,36.92,90.04,NEW,2024-04-20,19,26.59,SUP-024,50,Cutting Tools Family 3,True,C
+SKU-00382,Carbon Reamers Premium,CAT-008,Reamers,44.49,60.07,MATURE,2020-09-05,41,13.44,SUP-017,25,Cutting Tools Family 2,True,C
+SKU-00383,Carbon End Mills Elite,CAT-008,Taps,43.57,86.72,NEW,2024-06-23,43,18.45,SUP-037,100,Cutting Tools Family 3,True,C
+SKU-00384,Steel End Mills Ultra,CAT-008,Drill Bits,5.79,9.56,MATURE,2019-08-02,33,32.13,SUP-012,10,Cutting Tools Family 1,True,C
+SKU-00385,Titanium Taps Ultra,CAT-008,Taps,34.09,84.17,DECLINE,2017-10-03,24,41.51,SUP-023,1,Cutting Tools Family 4,True,C
+SKU-00386,Titanium Drill Bits Elite,CAT-008,Reamers,25.61,45.52,MATURE,2020-06-21,42,11.49,SUP-034,5,Cutting Tools Family 4,True,C
+SKU-00387,Composite Drill Bits Pro,CAT-008,Saw Blades,26.3,36.08,MATURE,2019-08-05,39,49.51,SUP-005,25,Cutting Tools Family 2,True,C
+SKU-00388,Titanium Saw Blades Advanced,CAT-008,Saw Blades,34.01,67.11,MATURE,2017-12-15,25,31.02,SUP-026,1,Cutting Tools Family 2,True,C
+SKU-00389,Titanium End Mills Max,CAT-008,Drill Bits,19.18,31.29,OBSOLETE,2015-10-05,21,45.33,,25,Cutting Tools Family 3,False,C
+SKU-00390,Steel Reamers Basic,CAT-008,Reamers,16.7,28.62,DECLINE,2018-06-01,35,23.55,SUP-047,1,Cutting Tools Family 2,True,C
+SKU-00391,Aluminum Saw Blades Ultra,CAT-008,Taps,7.8,11.52,NEW,2024-11-03,22,22.44,SUP-033,5,Cutting Tools Family 2,True,C
+SKU-00392,Aluminum Taps Premium,CAT-008,End Mills,28.83,45.85,MATURE,2020-03-31,27,3.9,SUP-038,100,Cutting Tools Family 2,True,C
+SKU-00393,Steel Reamers Advanced,CAT-008,Drill Bits,39.24,76.76,GROWTH,2023-02-07,43,28.09,SUP-006,50,Cutting Tools Family 4,True,C
+SKU-00394,Carbon Drill Bits Ultra,CAT-008,Drill Bits,14.41,19.6,DECLINE,2018-02-06,26,26.41,SUP-031,25,Cutting Tools Family 4,True,C
+SKU-00395,Titanium Taps Ultra,CAT-008,Taps,48.23,74.09,OBSOLETE,2015-06-23,37,35.61,,100,Cutting Tools Family 1,False,C
+SKU-00396,Carbon Reamers Max,CAT-008,Drill Bits,14.86,27.5,DECLINE,2018-02-26,19,31.15,SUP-026,100,Cutting Tools Family 4,True,C
+SKU-00397,Carbon Drill Bits Max,CAT-008,Saw Blades,42.32,92.2,MATURE,2017-06-15,24,19.82,SUP-016,5,Cutting Tools Family 2,True,C
+SKU-00398,Composite Reamers Advanced,CAT-008,End Mills,39.08,58.38,MATURE,2017-03-28,17,12.44,SUP-001,10,Cutting Tools Family 3,True,C
+SKU-00399,Steel Reamers Advanced,CAT-008,,40.16,98.48,MATURE,2020-10-01,35,30.19,SUP-037,5,Cutting Tools Family 4,True,C
+SKU-00400,Aluminum Reamers Premium,CAT-008,Reamers,21.07,50.8,GROWTH,2022-12-17,34,11.18,SUP-040,5,Cutting Tools Family 3,True,C
+SKU-00401,Composite Calipers Ultra,CAT-009,Gauges,37.8,53.47,MATURE,2018-07-28,42,24.1,SUP-013,50,Measuring Instruments Family 2,True,C
+SKU-00402,Titanium Micrometers Max,CAT-009,Micrometers,45.56,67.64,OBSOLETE,2015-07-07,32,24.78,SUP-025,50,Measuring Instruments Family 3,False,C
+SKU-00403,Steel Laser Measurers Basic,CAT-009,Calipers,21.73,38.48,MATURE,2017-03-21,40,13.85,SUP-017,5,Measuring Instruments Family 1,True,C
+SKU-00404,Composite Laser Measurers Elite,CAT-009,,16.3,32.21,MATURE,2020-02-13,14,12.1,SUP-026,50,Measuring Instruments Family 4,True,C
+SKU-00405,Titanium Micrometers Elite,CAT-009,Calipers,9.58,18.27,GROWTH,2022-10-12,18,1.9,SUP-017,100,Measuring Instruments Family 2,True,C
+SKU-00406,Aluminum Gauges Elite,CAT-009,Micrometers,35.58,55.86,MATURE,2017-07-02,24,28.21,SUP-021,10,Measuring Instruments Family 4,True,C
+SKU-00407,Composite Micrometers Advanced,CAT-009,Calipers,39.14,64.16,MATURE,2017-05-16,36,47.33,,50,Measuring Instruments Family 1,True,C
+SKU-00408,Aluminum Levels Ultra,CAT-009,Laser Measurers,39.34,90.0,Decline,2016-12-10,33,10.3,SUP-008,1,Measuring Instruments Family 4,True,C
+SKU-00409,Composite Levels Basic,CAT-009,Laser Measurers,19.92,46.34,GROWTH,2023-11-16,40,3.54,,10,Measuring Instruments Family 1,True,C
+SKU-00410,Composite Gauges Advanced,CAT-009,Gauges,25.7,36.34,DECLINE,2018-06-28,17,34.71,SUP-024,5,Measuring Instruments Family 4,True,C
+SKU-00411,Aluminum Levels Pro,CAT-009,Levels,11.82,27.79,MATURE,2017-07-10,33,21.32,SUP-005,100,Measuring Instruments Family 1,True,C
+SKU-00412,Carbon Gauges Advanced,CAT-009,Gauges,39.45,51.29,MATURE,2019-06-16,19,2.83,SUP-010,100,Measuring Instruments Family 1,True,C
+SKU-00413,Composite Calipers Max,CAT-009,Laser Measurers,18.68,29.44,NEW,2024-10-29,17,48.35,SUP-038,10,Measuring Instruments Family 3,True,C
+SKU-00414,Steel Gauges Ultra,CAT-009,Levels,33.83,60.86,Mature,2020-03-02,43,16.33,SUP-025,10,Measuring Instruments Family 3,True,C
+SKU-00415,Steel Calipers Max,CAT-009,Gauges,13.17,22.99,DECLINE,2017-08-17,35,19.72,SUP-021,1,Measuring Instruments Family 4,True,C
+SKU-00416,Steel Calipers Premium,CAT-009,Laser Measurers,8.53,16.66,MATURE,2019-10-17,15,39.05,SUP-009,1,Measuring Instruments Family 3,True,C
+SKU-00417,Composite Levels Ultra,CAT-010,Laser Measurers,33.28,62.51,MATURE,2019-10-24,28,35.75,SUP-021,50,Measuring Instruments Family 2,True,C
+SKU-00418,Composite Calipers Ultra,CAT-009,Laser Measurers,40.13,86.29,GROWTH,2022-09-18,22,22.5,SUP-002,10,Measuring Instruments Family 2,True,C
+SKU-00419,Aluminum Gauges Premium,CAT-009,Levels,46.44,99.09,MATURE,2020-02-24,30,1.64,SUP-041,50,Measuring Instruments Family 1,True,C
+SKU-00420,Composite Micrometers Pro,CAT-009,Levels,20.54,34.97,OBSOLETE,2012-10-17,30,35.09,SUP-012,50,Measuring Instruments Family 3,False,C
+SKU-00421,Steel Gauges Basic,CAT-009,Calipers,29.72,49.76,MATURE,2017-12-05,17,19.28,SUP-019,10,Measuring Instruments Family 4,True,C
+SKU-00422,Composite Micrometers Pro,CAT-009,,10.6,23.92,MATURE,2019-02-28,42,4.97,SUP-024,10,Measuring Instruments Family 1,True,C
+SKU-00423,Carbon Levels Premium,CAT-009,Laser Measurers,41.77,81.69,OBSOLETE,2016-01-30,34,25.29,SUP-027,100,Measuring Instruments Family 4,False,C
+SKU-00424,Composite Micrometers Max,CAT-009,Gauges,13.07,29.53,MATURE,2019-01-17,29,6.67,SUP-010,1,Measuring Instruments Family 4,True,C
+SKU-00425,Titanium Levels Ultra,CAT-009,Gauges,35.47,72.72,MATURE,2018-02-21,32,25.13,,100,Measuring Instruments Family 4,True,C
+SKU-00426,Composite Calipers Advanced,CAT-009,Gauges,47.09,109.28,OBSOLETE,2013-09-18,31,12.45,SUP-008,25,Measuring Instruments Family 1,False,C
+SKU-00427,Steel Gauges Pro,CAT-009,Laser Measurers,29.7,48.86,MATURE,2017-06-05,25,31.1,SUP-033,50,Measuring Instruments Family 1,True,C
+SKU-00428,Carbon Gauges Max,CAT-009,Laser Measurers,44.51,90.2,GROWTH,2022-08-01,43,4.29,SUP-041,10,Measuring Instruments Family 2,True,C
+SKU-00429,Aluminum Gauges Pro,CAT-009,Laser Measurers,19.96,27.3,MATURE,2019-10-08,14,32.12,SUP-007,100,Measuring Instruments Family 3,True,C
+SKU-00430,Aluminum Gauges Max,CAT-009,Levels,23.83,52.44,GROWTH,2022-07-28,37,13.89,SUP-010,1,Measuring Instruments Family 1,True,C
+SKU-00431,Aluminum Laser Measurers Basic,CAT-009,Calipers,5.52,10.15,OBSOLETE,2016-02-16,19,27.43,SUP-028,100,Measuring Instruments Family 1,False,C
+SKU-00432,Titanium Laser Measurers Ultra,CAT-009,Gauges,38.2,81.97,MATURE,2017-08-23,20,13.29,SUP-010,5,Measuring Instruments Family 1,True,C
+SKU-00433,Aluminum Laser Measurers Pro,CAT-009,Levels,38.31,78.79,MATURE,2020-07-20,35,7.28,SUP-039,10,Measuring Instruments Family 1,True,C
+SKU-00434,Composite Gauges Pro,CAT-009,Gauges,46.65,64.47,MATURE,2020-08-07,25,22.96,SUP-035,5,Measuring Instruments Family 2,True,C
+SKU-00435,Titanium Micrometers Elite,CAT-00,Gauges,33.87,72.64,MATURE,2017-06-05,23,22.59,SUP-032,100,Measuring Instruments Family 1,True,C
+SKU-00436,Carbon Micrometers Elite,CAT-009,Micrometers,28.66,45.84,NEW,2024-03-05,32,5.38,SUP-010,50,Measuring Instruments Family 3,True,C
+SKU-00437,Aluminum Calipers Max,CAT-009,Calipers,14.59,35.41,NEW,2024-09-04,35,31.3,SUP-030,1,Measuring Instruments Family 1,True,C
+SKU-00438,Composite Laser Measurers Advanced,CAT-009,Laser Measurers,23.37,30.81,MATURE,2018-10-08,22,22.57,SUP-001,5,Measuring Instruments Family 4,True,C
+SKU-00439,Steel Gauges Advanced,CAT-009,Laser Measurers,37.66,76.85,MATURE,2020-04-15,29,33.28,SUP-010,5,Measuring Instruments Family 3,True,C
+SKU-00440,Aluminum Laser Measurers Ultra,CAT-009,Micrometers,24.51,34.59,MATURE,2017-11-08,38,21.76,SUP-015,25,Measuring Instruments Family 1,True,C
+SKU-00441,Aluminum Micrometers Advanced,CAT-009,Laser Measurers,28.07,51.26,OBSOLETE,2014-08-27,30,27.39,SUP-041,5,Measuring Instruments Family 2,False,C
+SKU-00442,Aluminum Levels Pro,CAT-00,Levels,37.13,52.34,GROWTH,2022-11-27,28,36.96,SUP-047,1,Measuring Instruments Family 1,True,C
+SKU-00443,Titanium Micrometers Ultra,CAT-009,Laser Measurers,5.71,7.95,DECLINE,2018-06-14,42,21.3,SUP-033,10,Measuring Instruments Family 4,True,C
+SKU-00444,Titanium Levels Elite,CAT-009,Laser Measurers,8.65,21.13,DECLINE,2017-04-04,32,24.73,SUP-013,100,Measuring Instruments Family 3,True,C
+SKU-00445,Aluminum Gauges Advanced,CAT-009,Levels,32.76,71.78,MATURE,2019-02-11,27,18.62,SUP-009,50,Measuring Instruments Family 2,True,C
+SKU-00446,Aluminum Gauges Basic,CAT-009,Laser Measurers,40.99,69.69,DECLINE,2016-08-21,35,43.01,SUP-018,10,Measuring Instruments Family 1,True,C
+SKU-00447,Carbon Levels Advanced,CAT-009,Gauges,23.51,55.21,MATURE,2018-12-22,39,25.02,SUP-043,50,Measuring Instruments Family 3,True,C
+SKU-00448,Carbon Laser Measurers Premium,CAT-009,Levels,7.88,18.04,GROWTH,2022-11-15,39,1.19,SUP-004,100,Measuring Instruments Family 4,True,C
+SKU-00449,Aluminum Micrometers Advanced,CAT-009,Laser Measurers,23.34,43.5,NEW,2024-07-25,14,38.25,SUP-014,100,Measuring Instruments Family 2,True,C
+SKU-00450,Aluminum Gauges Pro,CAT-009,Levels,23.39,56.35,GROWTH,2022-07-20,31,44.1,SUP-045,25,Measuring Instruments Family 3,True,C
+SKU-00451,Titanium Cutting Fluid Pro,CAT-010,Cutting Fluid,9.97,16.42,MATURE,2020-03-25,14,27.71,,50,Lubricants & Fluids Family 1,True,C
+SKU-00452,Steel Grease Pro,CAT-010,Hydraulic Fluid,20.92,48.0,MATURE,2017-05-08,20,45.7,SUP-032,50,Lubricants & Fluids Family 4,True,C
+SKU-00453,Titanium Coolant Premium,CAT-010,Hydraulic Fluid,33.45,58.48,GROWTH,2022-10-04,7,5.22,SUP-009,100,Lubricants & Fluids Family 3,True,C
+SKU-00454,Carbon Motor Oil Elite,CAT-010,Coolant,42.3,72.7,MATURE,2020-04-16,16,44.23,SUP-012,10,Lubricants & Fluids Family 2,True,C
+SKU-00455,Titanium Motor Oil Ultra,CAT-010,Motor Oil,24.76,50.34,GROWTH,2023-07-06,13,21.54,SUP-040,50,Lubricants & Fluids Family 2,True,C
+SKU-00456,Carbon Cutting Fluid Max,CAT-010,Hydraulic Fluid,28.94,65.03,GROWTH,2023-04-14,20,1.05,SUP-043,5,Lubricants & Fluids Family 3,True,C
+SKU-00457,Carbon Motor Oil Max,CAT-01,Hydraulic Fluid,15.87,27.38,GROWTH,2023-02-18,18,15.62,SUP-039,100,Lubricants & Fluids Family 3,True,C
+SKU-00458,Steel Grease Pro,CAT-010,Grease,15.54,24.29,OBSOLETE,2012-08-09,17,27.89,SUP-047,1,Lubricants & Fluids Family 2,False,C
+SKU-00459,Aluminum Hydraulic Fluid Pro,CAT-010,Grease,44.22,93.51,MATURE,2018-04-06,7,10.26,SUP-034,10,Lubricants & Fluids Family 1,True,C
+SKU-00460,Carbon Hydraulic Fluid Advanced,CAT-010,Coolant,44.17,90.9,MATURE,2020-06-11,7,24.84,SUP-029,5,Lubricants & Fluids Family 1,True,C
+SKU-00461,Carbon Cutting Fluid Pro,CAT-010,Motor Oil,14.28,25.28,DECLINE,2016-03-08,16,25.44,SUP-001,1,Lubricants & Fluids Family 2,True,C
+SKU-00462,Steel Grease Elite,CAT-010,Hydraulic Fluid,40.67,56.25,MATURE,2017-08-20,19,31.46,,5,Lubricants & Fluids Family 4,True,C
+SKU-00463,Composite Cutting Fluid Premium,CAT-010,Coolant,44.67,97.27,MATURE,2017-12-12,15,43.72,SUP-041,10,Lubricants & Fluids Family 4,True,C
+SKU-00464,Steel Grease Elite,CAT-010,Grease,20.01,45.03,MATURE,2020-01-29,9,42.76,SUP-045,10,Lubricants & Fluids Family 3,True,C
+SKU-00465,Steel Motor Oil Elite,CAT-010,Coolant,8.41,14.84,DECLINE,2017-10-25,8,3.44,SUP-022,100,Lubricants & Fluids Family 4,True,C
+SKU-00466,Composite Coolant Pro,CAT-010,Motor Oil,13.18,28.88,DECLINE,2018-09-09,15,49.09,SUP-018,5,Lubricants & Fluids Family 1,True,C
+SKU-00467,Carbon Cutting Fluid Premium,CAT-010,Motor Oil,41.17,74.94,OBSOLETE,2015-04-09,16,16.13,SUP-019,10,Lubricants & Fluids Family 2,False,C
+SKU-00468,Composite Cutting Fluid Elite,CAT-010,Hydraulic Fluid,37.82,76.77,MATURE,2019-03-30,17,18.54,SUP-011,5,Lubricants & Fluids Family 3,True,C
+SKU-00469,Titanium Coolant Pro,CAT-010,Cutting Fluid,36.89,48.33,GROWTH,2022-08-30,7,18.72,SUP-031,25,Lubricants & Fluids Family 2,True,C
+SKU-00470,Titanium Hydraulic Fluid Premium,CAT-010,Coolant,39.78,77.89,NEW,2024-05-15,15,29.23,SUP-037,50,Lubricants & Fluids Family 2,True,C
+SKU-00471,Aluminum Motor Oil Premium,CAT-010,Grease,41.14,79.05,GROWTH,2023-10-27,9,31.06,SUP-029,10,Lubricants & Fluids Family 3,True,C
+SKU-00472,Steel Cutting Fluid Premium,CAT-010,Cutting Fluid,34.81,59.75,MATURE,2019-11-28,13,30.31,SUP-021,5,Lubricants & Fluids Family 4,True,C
+SKU-00473,Composite Cutting Fluid Pro,CAT-010,Coolant,43.37,84.56,MATURE,2018-09-11,16,20.81,SUP-011,100,Lubricants & Fluids Family 4,True,C
+SKU-00474,Carbon Motor Oil Basic,CAT-010,Coolant,14.1,23.64,GROWTH,2023-07-20,20,43.45,SUP-010,25,Lubricants & Fluids Family 3,True,C
+SKU-00475,Titanium Grease Basic,CAT-010,Motor Oil,13.46,18.74,MATURE,2019-12-03,9,41.11,SUP-018,100,Lubricants & Fluids Family 4,True,C
+SKU-00476,Titanium Motor Oil Max,CAT-010,Hydraulic Fluid,24.4,47.8,MATURE,2020-06-21,12,37.44,SUP-001,100,Lubricants & Fluids Family 1,True,C
+SKU-00477,Steel Cutting Fluid Basic,CAT-010,Grease,42.17,78.25,GROWTH,2023-09-09,10,23.13,SUP-006,25,Lubricants & Fluids Family 2,True,C
+SKU-00478,Aluminum Motor Oil Max,CAT-010,,36.45,63.5,MATURE,2018-11-25,11,13.05,SUP-006,50,Lubricants & Fluids Family 1,True,C
+SKU-00479,Titanium Hydraulic Fluid Advanced,CAT-010,Coolant,44.98,102.97,MATURE,2019-02-12,12,21.51,SUP-046,10,Lubricants & Fluids Family 4,True,C
+SKU-00480,Carbon Hydraulic Fluid Advanced,CAT-010,,19.64,46.76,OBSOLETE,2016-05-18,8,42.26,SUP-011,1,Lubricants & Fluids Family 2,False,C
+SKU-00481,Steel Coolant Pro,CAT-010,Grease,36.81,90.57,DECLINE,2018-03-10,19,37.43,SUP-032,50,Lubricants & Fluids Family 2,True,C
+SKU-00482,Aluminum Motor Oil Advanced,CAT-010,Hydraulic Fluid,0.0,0.0,MATURE,2017-02-08,19,15.97,SUP-035,25,Lubricants & Fluids Family 3,True,C
+SKU-00483,Steel Grease Max,CAT-010,Cutting Fluid,21.22,47.54,MATURE,2019-08-13,11,11.68,SUP-038,100,Lubricants & Fluids Family 4,True,C
+SKU-00484,Carbon Cutting Fluid Ultra,CAT-010,Grease,33.07,73.24,NEW,2024-07-25,17,0.37,SUP-003,50,Lubricants & Fluids Family 1,True,C
+SKU-00485,Steel Hydraulic Fluid Max,CAT-010,Grease,23.11,40.87,NEW,2024-01-29,9,22.17,SUP-010,50,Lubricants & Fluids Family 3,True,C
+SKU-00486,Steel Grease Max,CAT-010,Motor Oil,31.05,61.58,DECLINE,2017-03-23,20,18.64,SUP-028,50,Lubricants & Fluids Family 3,True,C
+SKU-00487,Titanium Coolant Ultra,CAT-010,Coolant,14.52,36.23,OBSOLETE,2012-02-17,7,23.11,SUP-038,1,Lubricants & Fluids Family 2,False,C
+SKU-00488,Carbon Grease Elite,CAT-010,Coolant,7.4,13.66,MATURE,2019-02-08,8,5.59,SUP-011,50,Lubricants & Fluids Family 4,True,C
+SKU-00489,Carbon Grease Advanced,CAT-010,Cutting Fluid,27.52,58.58,MATURE,2018-04-07,12,13.84,SUP-019,1,Lubricants & Fluids Family 4,True,C
+SKU-00490,Titanium Motor Oil Basic,CAT-010,Coolant,41.46,74.49,GROWTH,2023-08-09,12,29.03,SUP-017,50,Lubricants & Fluids Family 2,True,C
+SKU-00491,Steel Coolant Premium,CAT-010,Hydraulic Fluid,12.64,16.72,MATURE,2019-12-24,17,35.01,,100,Lubricants & Fluids Family 4,True,C
+SKU-00492,Composite Grease Max,CAT-010,Motor Oil,48.24,93.74,MATURE,2017-12-11,19,7.77,,1,Lubricants & Fluids Family 2,True,C
+SKU-00493,Steel Grease Basic,CAT-010,Grease,33.92,47.29,MATURE,2018-08-10,14,29.74,SUP-020,50,Lubricants & Fluids Family 4,True,C
+SKU-00494,Titanium Coolant Premium,CAT-010,Coolant,15.39,36.91,MATURE,2019-10-21,20,32.99,SUP-007,50,Lubricants & Fluids Family 3,True,C
+SKU-00495,Aluminum Coolant Max,CAT-010,Coolant,44.87,68.93,MATURE,2020-10-06,15,49.86,SUP-020,50,Lubricants & Fluids Family 2,True,C
+SKU-00496,Steel Grease Premium,CAT-010,Coolant,36.1,73.06,MATURE,2017-08-20,11,3.21,,25,Lubricants & Fluids Family 3,True,C
+SKU-00497,Titanium Motor Oil Pro,CAT-010,Coolant,24.59,43.66,MATURE,2018-10-15,20,15.37,SUP-046,10,Lubricants & Fluids Family 2,True,C
+SKU-00498,Titanium Cutting Fluid Advanced,CAT-010,Hydraulic Fluid,8.2,12.73,GROWTH,2023-04-01,8,13.5,,25,Lubricants & Fluids Family 3,True,C
+SKU-00499,Steel Hydraulic Fluid Advanced,CAT-010,Cutting Fluid,11.63,28.69,MATURE,2019-05-29,14,0.53,SUP-023,10,Lubricants & Fluids Family 2,True,C
+SKU-00500,Carbon Motor Oil Elite,CAT-010,Motor Oil,33.38,52.19,NEW,2024-05-17,13,18.34,SUP-036,50,Lubricants & Fluids Family 1,True,C

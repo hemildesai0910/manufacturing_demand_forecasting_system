@@ -1,0 +1,6 @@
+location_id,location_name,location_type,region,country,timezone,capacity_units
+DC-001,Chicago Distribution Center,DC,Midwest,USA,America/Chicago,50000
+DC-002,Atlanta Distribution Center,DC,Southeast,USA,America/New_York,40000
+DC-003,Los Angeles Distribution Center,DC,West,USA,America/Los_Angeles,45000
+PLT-001,Detroit Manufacturing Plant,PLANT,Midwest,USA,America/Detroit,30000
+PLT-002,Houston Manufacturing Plant,PLANT,South,USA,America/Chicago,35000
