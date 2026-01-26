@@ -1,0 +1,73 @@
+================================================================================
+DATA QUALITY ASSESSMENT REPORT - PHASE 3
+================================================================================
+
+Assessment Date: 2026-01-24 19:30:46
+
+DATASET OVERVIEW:
+  Product Master: 500 rows
+  Demand History: 334,200 rows
+  Inventory Snapshots: 79,919 rows
+
+ISSUE SUMMARY:
+--------------------------------------------------
+Missing Values.....................          5
+Duplicate Records..................      7,090
+Outliers (Quantity)................     11,355
+Outliers (Revenue).................     24,279
+Price Errors.......................          8
+Negative Quantities................      2,547
+Zero Quantities....................     31,099
+Negative Revenue...................      1,535
+Zero Revenue.......................     32,265
+Negative Inventory.................        502
+Future Dates.......................      1,651
+Demand Before Intro................      1,728
+Invalid SKU References.............      3,348
+Invalid Location References........      1,671
+Invalid Category References........         15
+Invalid Promotion References.......      3,829
+Whitespace Issues..................      3,342
+Case Inconsistencies...............          8
+--------------------------------------------------
+TOTAL ISSUES.......................    126,277
+
+Data Quality Score: 69.5%
+
+DETAILED FINDINGS:
+
+1. Missing Values:
+   product_master.subcategory: 20 (4.0%)
+   product_master.supplier_id: 38 (7.6%)
+   demand_history.customer_segment: 26,216 (7.8%)
+   demand_history.promotion_id: 308,675 (92.4%)
+   demand_history.sales_channel: 8,331 (2.5%)
+
+2. Duplicates:
+   demand_history: 6,299 records
+   inventory_snapshots: 791 records
+
+3. Outliers:
+   Quantity outliers: 11,355
+   Revenue outliers: 24,279
+   Price errors: 8
+
+4. Negative/Zero Values:
+   Negative quantities: 2,547
+   Zero quantities: 31,099
+   Negative revenue: 1,535
+   Zero revenue: 32,265
+   Negative inventory: 502
+
+5. Date Issues:
+   Future dates: 1,651
+   Demand before intro: 1,728
+
+6. Referential Integrity:
+   Invalid SKU references: 3,348
+   Invalid location references: 1,671
+   Invalid promotion references: 3,829
+
+7. Formatting Issues:
+   Whitespace: 3,342                                                                                  
+   Case inconsistencies: 8

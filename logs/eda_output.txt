@@ -1,0 +1,266 @@
+================================================================================
+EXPLORATORY DATA ANALYSIS - PHASE 4
+================================================================================
+Purpose: Understand demand patterns and business drivers
+Data Source: Clean datasets from Phase 3 (READ-ONLY)
+================================================================================
+
+[Step 1/10] Loading clean datasets...
+   ✓ Loaded 486 products
+   ✓ Loaded 285,784 demand transactions
+   ✓ Loaded 77,401 inventory snapshots
+   ✓ Date range: 2020-01-01 00:00:00 to 2026-01-24 00:00:00
+
+[Step 2/10] Analyzing overall demand trends...
+   Total demand over period: 15,731,874 units
+   Total revenue: $23,332,288,483.69
+   Average daily demand: 10,594 units
+   Average daily transactions: 192
+
+   Demand Trend:
+     First month: 8,293 units
+     Last month: 6,260 units
+     Overall growth: -24.5%
+
+[Step 3/10] Analyzing product segmentation (ABC classification)...
+
+   ABC Classification Analysis:
+     A Items:
+       - SKUs: 79 (23.9%)
+       - Quantity: 12,126,053 (77.1%)
+       - Revenue: $21,804,127,422.15 (93.5%)
+     B Items:
+       - SKUs: 100 (30.2%)
+       - Quantity: 3,220,460 (20.5%)
+       - Revenue: $1,474,298,881.94 (6.3%)
+     C Items:
+       - SKUs: 152 (45.9%)
+       - Quantity: 385,361 (2.4%)
+       - Revenue: $53,862,179.59 (0.2%)
+
+   Demand Variability (Coefficient of Variation):
+     A Items: CV = 0.82 (median: 0.67)
+     B Items: CV = 1.33 (median: 1.28)
+     C Items: CV = 2.47 (median: 2.85)
+
+[Step 4/10] Analyzing demand by product lifecycle stage...
+
+   Lifecycle Stage Analysis:
+     DECLINE:
+       - SKUs: 44
+       - Total demand: 1,252,599 units
+       - Avg per transaction: 30.9 units
+     GROWTH:
+       - SKUs: 62
+       - Total demand: 2,171,126 units
+       - Avg per transaction: 57.1 units
+     MATURE:
+       - SKUs: 177
+       - Total demand: 12,008,241 units
+       - Avg per transaction: 63.0 units
+     NEW:
+       - SKUs: 27
+       - Total demand: 231,650 units
+       - Avg per transaction: 54.2 units
+     OBSOLETE:
+       - SKUs: 21
+       - Total demand: 68,258 units
+       - Avg per transaction: 5.5 units
+
+[Step 5/10] Analyzing seasonality patterns...
+
+   Monthly Seasonality Index (100 = average):
+     January: 97
+     February: 100
+     March: 115
+     April: 115
+     May: 119
+     June: 109
+     July: 99
+     August: 96
+     September: 79
+     October: 83
+     November: 91
+     December: 96
+
+   Day of Week Pattern:
+     Monday: 125
+     Tuesday: 125
+     Wednesday: 125
+     Thursday: 124
+     Friday: 125
+     Saturday: 38
+     Sunday: 38
+
+   Holiday Impact:
+     Non-holiday avg: 55.0 units/transaction
+     Holiday avg: 59.0 units/transaction
+     Holiday lift: +7.4%
+
+[Step 6/10] Analyzing promotional impact...
+
+   Promotional Impact:
+     Non-promotional avg: 54.7 units/transaction
+     Promotional avg: 63.4 units/transaction
+     Promotional lift: +15.9%
+     % of transactions with promotion: 4.3%
+
+[Step 7/10] Analyzing demand distributions...
+
+   Demand Distribution Statistics:
+     Mean demand per transaction: 35.8 units
+     Median demand per transaction: 16.0 units
+     Std dev: 41.4 units
+
+   Demand Variability:
+     Mean CV: 1.68
+     Median CV: 1.25
+     High variability SKUs (CV > 1.0): 178 (53.8%)
+
+[Step 8/10] Analyzing inventory vs demand relationship...
+
+   Inventory Metrics:
+     Average days of supply: 38.4 days
+     Median days of supply: 39.0 days
+     Stockout rate: 8.8%
+
+[Step 9/10] Generating business insights...
+
+================================================================================
+BUSINESS INSIGHTS
+================================================================================
+
+1. FORECAST DIFFICULTY BY SKU:
+   ----------------------------------------------------------------------------
+   Easy to forecast: 20 SKUs (CV: 0.32)
+   Moderate to forecast: 97 SKUs (CV: 0.72)
+   Difficult to forecast: 178 SKUs (CV: 2.39)
+
+   → C items have highest variability (CV: 2.47)
+   → Recommend separate models for A/B/C items
+
+2. INVENTORY RISK ASSESSMENT:
+   ----------------------------------------------------------------------------
+   High inventory risk (>90 days supply): 0 snapshots (0.0%)
+   Stockout risk (<7 days supply): 6,287 snapshots (8.1%)
+
+   → Focus forecasting accuracy on A items to minimize working capital
+   → Implement safety stock policies for high-variability C items
+
+3. DEMAND SPIKE PERIODS:
+   ----------------------------------------------------------------------------
+   May: 119% of average (peak season)
+   March: 115% of average (peak season)
+   April: 115% of average (peak season)
+
+   → Plan inventory buildup 1-2 months before peak seasons
+   → Increase forecast frequency during peak periods
+
+4. EXTERNAL FACTOR IMPACTS:
+   ----------------------------------------------------------------------------
+   Holiday lift: +7.4%
+   Promotional lift: +15.9%
+
+   → Holidays and promotions significantly impact demand
+   → Must include these as features in forecasting models
+
+[Step 10/10] Providing feature engineering guidance...
+
+================================================================================
+PHASE 5 FEATURE ENGINEERING RECOMMENDATIONS
+================================================================================
+
+1. LAG FEATURES:
+   ----------------------------------------------------------------------------
+   Recommended lags based on autocorrelation patterns:
+   - Short-term: t-1, t-7 (weekly pattern)
+   - Medium-term: t-30 (monthly pattern)
+   - Long-term: t-90, t-365 (quarterly, yearly)
+
+   → A items: Focus on short-term lags (more stable)
+   → C items: Include longer lags to capture intermittent patterns
+
+2. ROLLING STATISTICS:
+   ----------------------------------------------------------------------------
+   - 7-day moving average (smooth weekly noise)
+   - 30-day moving average (monthly trend)
+   - 7-day rolling std (volatility measure)
+
+   → Use different windows for different ABC classes
+
+3. SEASONALITY ENCODING:
+   ----------------------------------------------------------------------------
+   - Month (1-12) - strong monthly patterns observed
+   - Quarter (1-4) - for quarterly business cycles
+   - Day of week (1-7) - B2B vs B2C differences
+   - Is weekend (binary)
+
+   → Consider Fourier features for smooth seasonal encoding
+
+4. CALENDAR FEATURES:
+   ----------------------------------------------------------------------------
+   - Is holiday (binary)
+   - Days to next holiday (countdown)
+   - Days since last holiday (post-holiday dip)
+
+   → Holiday effects last 3-7 days before and after
+
+5. PROMOTIONAL FEATURES:
+   ----------------------------------------------------------------------------
+   - Is promotion active (binary)
+   - Promotion type (categorical)
+   - Days since last promotion
+   - Promotion frequency (count in last 90 days)
+
+   → Capture post-promotion dip (pantry loading effect)
+
+6. PRODUCT FEATURES:
+   ----------------------------------------------------------------------------
+   - ABC classification (categorical)
+   - Lifecycle stage (categorical)
+   - Price (continuous)
+   - Lead time (continuous)
+
+   → Use for segmentation and model selection
+
+7. INVENTORY FEATURES:
+   ----------------------------------------------------------------------------
+   - Days of supply (continuous)
+   - Stockout flag (binary)
+   - Inventory turnover rate
+
+   → Stockouts constrain demand (censored data)
+
+8. SEGMENTATION STRATEGY:
+   ----------------------------------------------------------------------------
+   Recommend separate models for:
+   - A items: Statistical models (ARIMA, ETS) + ML (XGBoost)
+   - B items: ML models (LightGBM, Random Forest)
+   - C items: Intermittent demand models (Croston, TSB)
+
+   → Different forecast horizons by segment
+   → A items: 1-3 months, B items: 1-6 months, C items: 3-12 months
+
+================================================================================
+EDA COMPLETE
+================================================================================
+
+✅ CONFIRMATION:
+   - No data quality changes made in this phase
+   - All analysis performed on clean datasets from Phase 3
+   - No missing values filled
+   - No records removed or altered
+   - No features engineered (observation only)
+
+📊 DELIVERABLES:
+   - Business insights documented
+   - Demand patterns identified
+   - Seasonality quantified
+   - Feature engineering guidance provided
+
+➡️  NEXT STEPS:
+   - Proceed to Phase 5: Feature Engineering
+   - Implement recommended features
+   - Prepare data for modeling
+
+================================================================================

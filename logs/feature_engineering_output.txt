@@ -1,0 +1,91 @@
+================================================================================
+FEATURE ENGINEERING PIPELINE - PHASE 5 (OPTIMIZED)
+================================================================================
+Purpose: Create ML-ready features with strict data leakage prevention
+================================================================================
+
+📊 Configuration: Target=30d forecast, Lags=[1, 7, 14, 30, 90]
+
+[1/10] Loading clean datasets...
+   ✓ Loaded 486 products, 285,784 transactions
+
+[2/10] Creating daily demand aggregation...
+   ✓ Created grid: 733,496 rows (331 SKUs × 2216 days)
+
+[3/10] Creating target (next 30d demand)...
+   ✓ Target created, 723,566 rows remaining
+
+[4/10] Creating lag features...
+   ✓ Created demand_lag_1d
+   ✓ Created demand_lag_7d
+   ✓ Created demand_lag_14d
+   ✓ Created demand_lag_30d
+   ✓ Created demand_lag_90d
+   ✓ Removed warmup, 693,776 rows remaining
+
+[5/10] Creating rolling statistics...
+   ✓ Created MA and STD for 7d window
+   ✓ Created MA and STD for 14d window
+   ✓ Created MA and STD for 30d window
+
+[6/10] Creating trend features...
+   ✓ Created 3 trend features
+
+[7/10] Creating seasonality features...
+   ✓ Created 11 seasonality features
+
+[8/10] Creating calendar features...
+   ✓ Created is_holiday
+
+[9/10] Creating promotional features...
+   ✓ Created is_promotion
+
+[10/10] Creating product features...
+   ✓ Created 13 product features
+
+[11/11] Finalizing feature dataset...
+   ✓ Final dataset: 691,459 rows, 41 features
+   ✓ Saved: /home/hemil.desai/Documents/Azilen_Internship/ML_DS/data/features/demand_features_h30.csv
+
+[12/12] Creating train/val/test splits...
+   Train: 484,253 rows (2020-04-07 00:00:00 to 2024-04-08 00:00:00)
+   Val:   103,603 rows (2024-04-09 00:00:00 to 2025-02-15 00:00:00)
+   Test:  103,603 rows (2025-02-16 00:00:00 to 2025-12-25 00:00:00)
+
+   ✓ Saved train/val/test splits
+
+================================================================================
+FEATURE ENGINEERING COMPLETE!
+================================================================================
+
+📊 DATASET STATISTICS:
+   Total rows: 691,459
+   Total features: 41
+   Forecast horizon: 30 days
+
+📈 FEATURE BREAKDOWN:
+   Lag features: 5
+   Rolling statistics: 6
+   Trend features: 3
+   Seasonality features: 11
+   Calendar features: 1
+   Promotional features: 1
+   Product features: 13
+
+✅ DATA LEAKAGE PREVENTION:
+   ✓ All features at time t use data from ≤ t only
+   ✓ Lag features properly shifted
+   ✓ Rolling statistics use shift(1)
+
+📁 OUTPUT FILES:
+   /home/hemil.desai/Documents/Azilen_Internship/ML_DS/data/features/demand_features_h30.csv
+   /home/hemil.desai/Documents/Azilen_Internship/ML_DS/data/features/train_features_h30.csv
+   /home/hemil.desai/Documents/Azilen_Internship/ML_DS/data/features/val_features_h30.csv
+   /home/hemil.desai/Documents/Azilen_Internship/ML_DS/data/features/test_features_h30.csv
+
+✅ Features ready for modeling
+✅ No data leakage detected
+✅ Train/val/test splits created
+
+➡️  Next: Phase 6 - Baseline Modeling
+================================================================================

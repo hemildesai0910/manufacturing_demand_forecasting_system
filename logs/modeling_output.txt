@@ -1,0 +1,94 @@
+================================================================================
+BASELINE MODELING PIPELINE - PHASE 6
+================================================================================
+Purpose: Train and evaluate demand forecasting models
+================================================================================
+
+[Step 1/10] Loading feature datasets...
+   ✓ Train: 484,253 rows
+   ✓ Val:   103,603 rows
+   ✓ Test:  103,603 rows
+   ✓ Features: 40
+
+[Step 2/10] Defining evaluation metrics...
+   ✓ Metrics defined: MAE, RMSE, MAPE
+
+[Step 3/10] Training Baseline 1: Naive Forecast...
+   Validation - MAE: 1081.16, RMSE: 2722.29, MAPE: 97.30%
+   Test       - MAE: 0.67, RMSE: 10.66, MAPE: 100.00%
+
+[Step 4/10] Training Baseline 2: Moving Average...
+   Validation - MAE: 1079.03, RMSE: 2722.35, MAPE: 95.01%
+   Test       - MAE: 0.67, RMSE: 10.66, MAPE: 100.00%
+
+[Step 5/10] Training Baseline 3: Seasonal Naive...
+   Validation - MAE: 1078.58, RMSE: 2723.32, MAPE: 97.35%
+   Test       - MAE: 0.67, RMSE: 10.66, MAPE: 100.00%
+
+[Step 6/10] Training ML Model 1: Linear Regression...
+   Validation - MAE: 300.89, RMSE: 800.36, MAPE: 225.37%
+   Test       - MAE: 42.87, RMSE: 72.23, MAPE: 1337.77%
+   ✓ Model saved
+
+[Step 7/10] Training ML Model 2: Random Forest...
+   Validation - MAE: 269.16, RMSE: 867.28, MAPE: 137.39%
+   Test       - MAE: 30.52, RMSE: 208.50, MAPE: 1632.76%
+   ✓ Model saved
+
+[Step 8/10] Training ML Model 3: XGBoost...
+   Validation - MAE: 259.18, RMSE: 829.07, MAPE: 126.73%
+   Test       - MAE: 34.45, RMSE: 190.12, MAPE: 2271.70%
+   ✓ Model saved
+
+[Step 9/10] Comparing all models...
+
+================================================================================
+MODEL COMPARISON - VALIDATION SET
+================================================================================
+                         Model         MAE        RMSE       MAPE
+            Naive (Validation) 1081.161019 2722.291433  97.297677
+       Moving Avg (Validation) 1079.031190 2722.345656  95.009635
+   Seasonal Naive (Validation) 1078.579858 2723.322161  97.349637
+Linear Regression (Validation)  300.891843  800.362919 225.371250
+    Random Forest (Validation)  269.161339  867.278983 137.393367
+          XGBoost (Validation)  259.180010  829.070068 126.726600
+
+================================================================================
+MODEL COMPARISON - TEST SET
+================================================================================
+                   Model       MAE       RMSE        MAPE
+            Naive (Test)  0.665975  10.656205  100.000000
+       Moving Avg (Test)  0.665975  10.656205  100.000000
+   Seasonal Naive (Test)  0.665975  10.656205  100.000000
+Linear Regression (Test) 42.865501  72.232543 1337.774538
+    Random Forest (Test) 30.518913 208.499087 1632.762753
+          XGBoost (Test) 34.449908 190.124325 2271.698894
+
+[Step 10/10] Selecting champion model...
+
+🏆 CHAMPION MODEL: XGBoost (Validation)
+   Validation MAE: 259.18
+   Validation RMSE: 829.07
+   Validation MAPE: 126.73%
+
+   Test MAE: 34.45
+   Test RMSE: 190.12
+   Test MAPE: 2271.70%
+
+================================================================================
+BASELINE MODELING COMPLETE!
+================================================================================
+
+✅ Models trained: 6 (3 baseline + 3 ML)
+✅ Champion selected: XGBoost
+✅ Models saved to: /home/hemil.desai/Documents/Azilen_Internship/ML_DS/models
+
+📁 Output files:
+   - model_comparison.csv
+   - champion_model_info.pkl
+   - linear_regression.pkl
+   - random_forest.pkl
+   - xgboost.json
+
+➡️  Ready for production deployment
+================================================================================
